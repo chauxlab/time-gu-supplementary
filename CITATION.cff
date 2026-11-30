@@ -5,4 +5,5 @@ type: dataset
 authors:
   - family-names: Chaux
     given-names: Alcides
+    affiliation: ChauxLab Institute
 license: CC-BY-4.0
