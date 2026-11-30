@@ -1,0 +1,67 @@
+oa,pmid,doi,year,type,title,seeds,status
+W4393935425,38572751,10.3322/caac.21834,2024,article,Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries,10.1016/j.critrevonc.2026.105575,new
+W2622499649,28596308,10.1126/science.aan6733,2017,article,Mismatch repair deficiency predicts response of solid tumors to PD-1 blockade,10.1016/j.critrevonc.2026.105575,new
+W2128739912,22257792,10.1016/j.ejca.2011.11.036,2012,article,Radiomics: Extracting more information from medical images using advanced feature analysis,10.1016/j.critrevonc.2026.105575,new
+W2222086386,26406148,10.1056/nejmoa1510665,2015,article,Nivolumab versus Everolimus in Advanced Renal-Cell Carcinoma,10.1016/j.critrevonc.2026.105575,new
+W2726542547,28276433,10.1038/nrdp.2017.9,2017,review,Renal cell carcinoma,10.1016/j.critrevonc.2026.105575,new
+W2796153844,29625048,10.1016/j.cell.2018.03.022,2018,article,"Cell-of-Origin Patterns Dominate the Molecular Classification of 10,000 Tumors from 33 Types of Cancer",10.1016/j.critrevonc.2026.105575,new
+W2123914905,7884429,10.1200/jco.1995.13.3.688,1995,article,Results of treatment of 255 patients with metastatic renal cell carcinoma who received high-dose recombinant interleukin-2 therapy.,10.1016/j.critrevonc.2026.105575,new
+W2115494288,21248752,10.1038/nature09639,2011,article,Exome sequencing identifies frequent mutation of the SWI/SNF complex gene PBRM1 in renal carcinoma,10.1016/j.critrevonc.2026.105575,new
+W3142541826,33811121,10.1158/2159-8290.cd-20-1311,2021,review,Liquid Biopsy: From Discovery to Clinical Application,10.1016/j.critrevonc.2026.105575,new
+W2772677509,29208439,10.1016/s1470-2045(17)30607-1,2017,review,De-novo and acquired resistance to immune checkpoint targeting,10.1016/j.critrevonc.2026.105575,new
+W2908503672,30589920,10.1001/jamaoncol.2018.5801,2018,article,Analysis of the Prevalence of Microsatellite Instability in Prostate Cancer and Response to Immune Checkpoint Blockade,10.1016/j.critrevonc.2026.105575,new
+W3096713247,33157048,10.1016/j.ccell.2020.10.011,2020,article,Molecular Subsets in Renal Cancer Determine Outcome to Checkpoint and Angiogenesis Blockade,10.1016/j.critrevonc.2026.105575,new
+W2788431960,29489427,10.1200/jco.2017.75.7740,2018,article,Alterations in DNA Damage Response and Repair Genes as Potential Marker of Clinical Benefit From PD-1/PD-L1 Blockade in Advanced Urothelial Cancers,10.1016/j.critrevonc.2026.105575,already_captured
+W4398213922,38788900,10.1016/j.annonc.2024.05.537,2024,article,"Renal cell carcinoma: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",10.1016/j.critrevonc.2026.105575,new
+W2888172308,30158554,10.1038/s41467-018-05992-x,2018,article,EMT- and stroma-related gene expression and resistance to PD-1 blockade in urothelial cancer,10.1016/j.critrevonc.2026.105575,new
+W3171472218,34112949,10.1038/s41416-021-01413-x,2021,review,Cancer immunotherapy: it’s time to better predict patients’ response,10.1016/j.critrevonc.2026.105575,new
+W4399863709,38902727,10.1186/s12943-024-02040-9,2024,review,Advances in spatial transcriptomics and its applications in cancer research,10.1016/j.critrevonc.2026.105575,new
+W4392769651,38490358,10.1016/j.annonc.2024.03.001,2024,article,ESMO Clinical Practice Guideline interim update on first-line therapy in advanced urothelial carcinoma,10.1016/j.critrevonc.2026.105575,new
+W4402131054,39223656,10.1186/s13045-024-01600-2,2024,review,Cancer associated fibroblasts and metabolic reprogramming: unraveling the intricate crosstalk in tumor evolution,10.1016/j.critrevonc.2026.105575,new
+W2995658490,31865400,10.1007/s00262-019-02453-2,2019,review,The effect of antibiotics on clinical outcomes in immune-checkpoint blockade: a systematic review and meta-analysis of observational studies,10.1016/j.critrevonc.2026.105575,new
+W3089738108,32988971,10.1158/1078-0432.ccr-20-2371,2020,article,Characterizing CDK12-Mutated Prostate Cancers,10.1016/j.critrevonc.2026.105575,new
+W4294991252,36071479,10.1186/s13046-022-02469-0,2022,review,The role of DNA damage repair (DDR) system in response to immune checkpoint inhibitor (ICI) therapy,10.1016/j.critrevonc.2026.105575,new
+W4400193939,38949888,10.1158/1078-0432.ccr-23-3403,2024,article,"Microsatellite Instability, Tumor Mutational Burden, and Response to Immune Checkpoint Blockade in Patients with Prostate Cancer",10.1016/j.critrevonc.2026.105575,new
+W3048690183,32903369,10.3389/fonc.2020.01644,2020,review,Predictive Biomarkers of Response to Immunotherapy in Metastatic Renal Cell Cancer,10.1016/j.critrevonc.2026.105575,new
+W4362718530,37060647,10.1016/j.ctrv.2023.102558,2023,review,Clinico-pathological implications of the 2022 WHO Renal Cell Carcinoma classification,10.1016/j.critrevonc.2026.105575,new
+W4407189903,39915003,10.1136/jitc-2024-010311,2025,article,Tumor mutational burden and survival on immune checkpoint inhibition in >8000 patients across 24 cancer types,10.1016/j.critrevonc.2026.105575,new
+W4409698799,40361336,10.3390/cancers17091408,2025,review,Advancing Cancer Treatment: A Review of Immune Checkpoint Inhibitors and Combination Strategies,10.1016/j.critrevonc.2026.105575,new
+W4376255465,37250628,10.3389/fmed.2023.1192762,2023,review,Immune checkpoint inhibitors efficacy across solid cancers and the utility of PD-L1 as a biomarker of response: a systematic review and meta-analysis,10.1016/j.critrevonc.2026.105575,new
+W4392520083,38446479,10.1001/jamanetworkopen.2024.1215,2024,review,Significance of PD-L1 in Metastatic Urothelial Carcinoma Treated With Immune Checkpoint Inhibitors: A Systematic Review and Meta-Analysis,10.1016/j.critrevonc.2026.105575,new
+W4404586216,39577421,10.1016/j.ccell.2024.10.016,2024,article,Molecular heterogeneity in urothelial carcinoma and determinants of clinical benefit to PD-L1 blockade,10.1016/j.critrevonc.2026.105575,new
+W3198818236,34502458,10.3390/ijms22179550,2021,review,The Role of Somatic Mutations on the Immune Response of the Tumor Microenvironment in Prostate Cancer,10.1016/j.critrevonc.2026.105575,new
+W4399259144,38823511,10.1038/s41591-024-03091-7,2024,article,Pembrolizumab for advanced urothelial carcinoma: exploratory ctDNA biomarker analyses of the KEYNOTE-361 phase 3 trial,10.1016/j.critrevonc.2026.105575,already_captured
+W4398783979,38787530,10.1158/1078-0432.ccr-24-0400,2024,article,Evaluating Immune Checkpoint Blockade in Metastatic Castration-Resistant Prostate Cancers with Deleterious CDK12 Alterations in the Phase 2 IMPACT Trial,10.1016/j.critrevonc.2026.105575,new
+W4407100612,39941847,10.3390/cancers17030480,2025,review,Evaluating Tumour Mutational Burden as a Key Biomarker in Personalized Cancer Immunotherapy: A Pan-Cancer Systematic Review,10.1016/j.critrevonc.2026.105575,new
+W2933370582,30987368,10.3390/ijms20071692,2019,review,Targeting the PD-1/PD-L1 Pathway in Renal Cell Carcinoma,10.1016/j.critrevonc.2026.105575,new
+W3160137056,33984678,10.1016/j.esmoop.2021.100118,2021,article,Immune-inflammatory biomarkers as prognostic factors for immunotherapy in pretreated advanced urinary tract cancer patients: an analysis of the Italian SAUL cohort,10.1016/j.critrevonc.2026.105575,new
+W4360999536,36973495,10.1038/s41581-023-00700-5,2023,review,Immunogenicity in renal cell carcinoma: shifting focus to alternative sources of tumour-specific antigens,10.1016/j.critrevonc.2026.105575,new
+W3101158078,33199495,10.1158/1078-0432.ccr-20-3877,2020,article,CDK12 Deficiency and the Immune Microenvironment in Prostate Cancer,10.1016/j.critrevonc.2026.105575,new
+W4385421115,37568390,10.3390/jcm12154987,2023,review,Biomarkers for Immune Checkpoint Inhibitors in Renal Cell Carcinoma,10.1016/j.critrevonc.2026.105575,new
+W4393932918,38573063,10.1097/js9.0000000000001372,2024,review,Prognostic significance of circulating tumor DNA in urothelial carcinoma: a systematic review and meta-analysis,10.1016/j.critrevonc.2026.105575,new
+W3204012609,34611422,10.2147/jir.s334041,2021,article,Development of an Interferon Gamma Response-Related Signature for Prediction of Survival in Clear Cell Renal Cell Carcinoma,10.1016/j.critrevonc.2026.105575,new
+W4405539764,39693589,10.1200/po-24-00667,2024,article,Longitudinal Testing of Circulating Tumor DNA in Patients With Metastatic Renal Cell Carcinoma,10.1016/j.critrevonc.2026.105575,new
+W4409150464,40181579,10.1080/07853890.2025.2486592,2025,review,Elevated circulating IL-8 correlates with poor prognosis in urological cancers: a meta-analysis and bioinformatic validation,10.1016/j.critrevonc.2026.105575,new
+W4409039243,40156709,10.1007/s12672-025-02128-8,2025,review,Review of recent molecular pathology of bladder urothelial carcinoma,10.1016/j.critrevonc.2026.105575,new
+W3136497127,33849811,10.1016/j.clgc.2021.03.012,2021,article,Three-Dimensional Deep Noninvasive Radiomics for the Prediction of Disease Control in Patients With Metastatic Urothelial Carcinoma treated With Immunotherapy,10.1016/j.critrevonc.2026.105575,new
+W4387616251,37833455,10.1038/s41598-023-44103-9,2023,article,"Efficacy of immune checkpoint inhibitor therapy for advanced urothelial carcinoma in real-life clinical practice: results of a multicentric, retrospective study",10.1016/j.critrevonc.2026.105575,new
+W4409205643,40260236,10.3389/fimmu.2025.1506278,2025,review,The role of immunotherapy in targeting tumor microenvironment in genitourinary cancers,10.1016/j.critrevonc.2026.105575,new
+W4297221372,36154696,10.1152/ajpcell.00255.2022,2022,review,The convergence of tumor suppressors on the type I interferon pathway in clear cell renal cell carcinoma and its therapeutic implications,10.1016/j.critrevonc.2026.105575,new
+W3085357535,32905456,,2020,review,Applications of radiomics in genitourinary tumors.,10.1016/j.critrevonc.2026.105575,new
+W4385500399,37547445,10.1177/17588359231189436,2023,review,Immune gene signatures as prognostic criteria for cancer patients,10.1016/j.critrevonc.2026.105575,new
+W4411348977,40606769,10.1016/j.jlb.2025.100305,2025,review,"Blood and urine-based biomarkers in prostate cancer: Current advances, clinical applications, and future directions",10.1016/j.critrevonc.2026.105575,new
+W4411101667,40563466,10.3390/biom15060826,2025,review,Role of Tumor Microenvironment in Prostate Cancer Immunometabolism,10.1016/j.critrevonc.2026.105575,new
+W4413099981,40784845,10.1016/j.urolonc.2025.07.034,2025,review,Liquid biopsy testing in urological cancers: Focus on urine,10.1016/j.critrevonc.2026.105575,new
+W4413990464,41010985,10.3390/medicina61091595,2025,review,Clinical Evidence for Microbiome-Based Strategies in Cancer Immunotherapy: A State-of-the-Art Review,10.1016/j.critrevonc.2026.105575,new
+W4413901863,40963620,10.3389/fimmu.2025.1643533,2025,review,Characteristics of the tumor microenvironment and potential immunotherapy strategies in renal cell carcinoma,10.1016/j.critrevonc.2026.105575,new
+W4412609848,40712901,10.1016/j.critrevonc.2025.104862,2025,review,Emerging biomarkers in bladder cancer: Translating molecular advances into precision oncology,10.1016/j.critrevonc.2026.105575,new
+W4417035730,41343030,10.1007/s11255-025-04912-5,2025,review,Artificial intelligence and multi-omics integration in liquid biopsy for genitourinary cancers: a systematic scoping review,10.1016/j.critrevonc.2026.105575,new
+W4410729302,40491916,10.3389/fimmu.2025.1592761,2025,review,Role of tumor mutational burden in patients with urothelial carcinoma treated with immune checkpoint inhibitors: a systematic review and meta-analysis,10.1016/j.critrevonc.2026.105575,new
+W7144346478,41916996,10.1038/s41467-026-70978-z,2026,article,PD-1 blockade plus tyrosine kinase inhibitor remodels the tumor microenvironment in advanced renal cell carcinoma,10.1016/j.critrevonc.2026.105575,already_captured
+W4416016309,41281745,10.7150/ijbs.114618,2025,article,Single-cell and spatial transcriptomic analysis reveal cellular heterogeneity and cancer cell-intrinsic major histocompatibility complex II expression in urothelial carcinoma,10.1016/j.critrevonc.2026.105575,new
+W4416953579,41415556,10.3389/fonc.2025.1581275,2025,review,"Unraveling the complexity of PD-L1 assays: a descriptive review of the methodology, scoring, and practical implications",10.1016/j.critrevonc.2026.105575,new
+W7124433877,41546087,10.1186/s12967-026-07720-2,2026,review,Recent advances and future prospects of immunotherapeutic approaches in prostate cancer,10.1016/j.critrevonc.2026.105575,new
+W7134819140,41804750,10.1002/ctm2.70638,2026,article,Multi‐omic profiling defines three distinct molecular subtypes of urothelial carcinoma with implications for precision therapy,10.1016/j.critrevonc.2026.105575,new
+W7118835930,41567195,10.3389/fimmu.2025.1629001,2026,article,Revealing intra-group immunotherapy response heterogeneity in metastatic urothelial carcinoma through interpretable feature extraction and spectral clustering,10.1016/j.critrevonc.2026.105575,new
+W7130710577,41764808,10.1016/j.prp.2026.156372,2026,article,PD-L1 expression across urothelial carcinoma subtypes: A multicenter comparison of 22C3 and SP142 for clinical decision-making in the immunotherapy era,10.1016/j.critrevonc.2026.105575,new
+W4410566033,40530111,10.21037/tcr-2024-2516,2025,editorial,Microsatellite instability (MSI) and the tumor mutation burden (TMB) as biomarkers of response to immune checkpoint inhibitors in prostate cancer,10.1016/j.critrevonc.2026.105575,new

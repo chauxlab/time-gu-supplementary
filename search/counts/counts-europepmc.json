@@ -1,0 +1,40 @@
+{
+ "date": "2026-11-16",
+ "layers": {
+  "A1e": {
+   "layer": "A",
+   "n_total": 84,
+   "n_retrieved": 84,
+   "equation": "(TITLE_ABS:\"tumor immune microenvironment\" OR TITLE_ABS:\"immune microenvironment\" OR TITLE_ABS:\"immune evasion\" OR TITLE_ABS:\"immune escape\" OR TITLE_ABS:immunosuppress*) AND (TITLE_ABS:\"prostate cancer\" OR TITLE_ABS:urothelial OR TITLE_ABS:\"bladder cancer\" OR TITLE_ABS:\"renal cell carcinoma\") AND (PUB_TYPE:\"Clinical Trial\" OR PUB_TYPE:\"Randomized Controlled Trial\" OR PUB_TYPE:\"Meta-Analysis\" OR PUB_TYPE:\"Systematic Review\") AND PUB_YEAR:[2018 TO 2026] NOT (PUB_TYPE:Editorial OR PUB_TYPE:Comment OR PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:Letter OR PUB_TYPE:News)"
+  },
+  "A2e": {
+   "layer": "A",
+   "n_total": 117,
+   "n_retrieved": 117,
+   "equation": "(TITLE_ABS:\"prostate cancer\" OR TITLE_ABS:urothelial OR TITLE_ABS:\"bladder cancer\" OR TITLE_ABS:\"renal cell carcinoma\") AND (TITLE_ABS:immunotherap* OR TITLE_ABS:\"PD-1\" OR TITLE_ABS:\"PD-L1\") AND (TITLE_ABS:biomarker* OR TITLE_ABS:\"tumor microenvironment\" OR TITLE_ABS:\"immune infiltrat*\" OR TITLE_ABS:\"gene expression\") AND (PUB_TYPE:\"Clinical Trial\" OR PUB_TYPE:\"Randomized Controlled Trial\" OR PUB_TYPE:\"Clinical Trial, Phase II\" OR PUB_TYPE:\"Clinical Trial, Phase III\") AND PUB_YEAR:[2018 TO 2026] NOT (PUB_TYPE:Editorial OR PUB_TYPE:Comment OR PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:Letter OR PUB_TYPE:News)"
+  },
+  "B1e": {
+   "layer": "B",
+   "n_total": 393,
+   "n_retrieved": 100,
+   "equation": "(TITLE_ABS:\"tumor immune microenvironment\" OR TITLE_ABS:\"immune microenvironment\" OR TITLE_ABS:\"immune evasion\" OR TITLE_ABS:\"immune escape\" OR TITLE_ABS:immunosuppress*) AND (TITLE_ABS:\"prostate cancer\" OR TITLE_ABS:urothelial OR TITLE_ABS:\"bladder cancer\" OR TITLE_ABS:\"renal cell carcinoma\") AND (TITLE_ABS:spatial OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"multi-omics\" OR TITLE_ABS:\"artificial intelligence\" OR TITLE_ABS:\"deep learning\" OR TITLE_ABS:\"digital pathology\") AND (TITLE_ABS:immunohistochemistry OR TITLE_ABS:\"flow cytometry\" OR TITLE_ABS:multiplex OR TITLE_ABS:\"mass cytometry\" OR TITLE_ABS:\"validation cohort\" OR TITLE_ABS:\"independent cohort\" OR TITLE_ABS:\"tissue microarray\" OR TITLE_ABS:\"patient samples\" OR TITLE_ABS:\"tumor samples\" OR TITLE_ABS:\"tumour samples\" OR TITLE_ABS:\"clinical trial\" OR TITLE_ABS:\"immune checkpoint inhibitor*\" OR TITLE_ABS:\"single-cell RNA\" OR TITLE_ABS:\"spatial transcriptom*\") AND PUB_YEAR:[2020 TO 2026] NOT PUB_TYPE:Review NOT (PUB_TYPE:Editorial OR PUB_TYPE:Comment OR PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:Letter OR PUB_TYPE:News)"
+  },
+  "B2e": {
+   "layer": "B",
+   "n_total": 71,
+   "n_retrieved": 71,
+   "equation": "(TITLE_ABS:\"tumor immune microenvironment\" OR TITLE_ABS:\"immune microenvironment\" OR TITLE_ABS:\"immune evasion\") AND (TITLE_ABS:\"prostate cancer\" OR TITLE_ABS:urothelial OR TITLE_ABS:\"bladder cancer\" OR TITLE_ABS:\"renal cell carcinoma\") AND (TITLE_ABS:immunotherap* OR TITLE_ABS:\"PD-1\" OR TITLE_ABS:\"PD-L1\") AND (TITLE_ABS:resistan* OR TITLE_ABS:refractory OR TITLE_ABS:nonrespon*) AND (TITLE_ABS:immunohistochemistry OR TITLE_ABS:\"flow cytometry\" OR TITLE_ABS:multiplex OR TITLE_ABS:\"mass cytometry\" OR TITLE_ABS:\"validation cohort\" OR TITLE_ABS:\"independent cohort\" OR TITLE_ABS:\"tissue microarray\" OR TITLE_ABS:\"patient samples\" OR TITLE_ABS:\"tumor samples\" OR TITLE_ABS:\"tumour samples\" OR TITLE_ABS:\"clinical trial\" OR TITLE_ABS:\"immune checkpoint inhibitor*\" OR TITLE_ABS:\"single-cell RNA\" OR TITLE_ABS:\"spatial transcriptom*\") AND PUB_YEAR:[2020 TO 2026] NOT PUB_TYPE:Review NOT (PUB_TYPE:Editorial OR PUB_TYPE:Comment OR PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:Letter OR PUB_TYPE:News)"
+  },
+  "C1e": {
+   "layer": "C",
+   "n_total": 453,
+   "n_retrieved": 30,
+   "equation": "(TITLE_ABS:\"tumor immune microenvironment\" OR TITLE_ABS:\"immune microenvironment\" OR TITLE_ABS:\"immune evasion\" OR TITLE_ABS:\"immune escape\" OR TITLE_ABS:immunosuppress*) AND (TITLE_ABS:\"prostate cancer\" OR TITLE_ABS:urothelial OR TITLE_ABS:\"bladder cancer\" OR TITLE_ABS:\"renal cell carcinoma\") AND PUB_TYPE:Review AND PUB_YEAR:[2023 TO 2026] NOT (PUB_TYPE:Editorial OR PUB_TYPE:Comment OR PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:Letter OR PUB_TYPE:News)"
+  }
+ },
+ "unique_in_europepmc": 376,
+ "already_in_pubmed_434": 218,
+ "new_records": 158,
+ "new_preprints": 13,
+ "without_abstract": 0
+}

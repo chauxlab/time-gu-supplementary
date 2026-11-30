@@ -1,0 +1,47 @@
+{
+ "date": "2026-11-16",
+ "layers": {
+  "A1": {
+   "layer": "A",
+   "n_total": 123,
+   "n_retrieved": 123,
+   "equation": "(\"tumor microenvironment\"[MeSH] OR \"immune microenvironment\"[tiab] OR \"immune evasion\"[tiab] OR \"immune escape\"[tiab] OR immunosuppressi*[tiab]) AND (\"prostate cancer\"[tiab] OR urothelial[tiab] OR \"bladder cancer\"[tiab] OR \"renal cell carcinoma\"[tiab]) AND (\"Clinical Trial\"[pt] OR \"Randomized Controlled Trial\"[pt] OR \"Meta-Analysis\"[pt] OR \"Systematic Review\"[pt]) AND 2018:2026[dp] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "A2": {
+   "layer": "A",
+   "n_total": 139,
+   "n_retrieved": 139,
+   "equation": "(\"prostate cancer\"[tiab] OR urothelial[tiab] OR \"bladder cancer\"[tiab] OR \"renal cell carcinoma\"[tiab]) AND (immunotherap*[tiab] OR \"PD-1\"[tiab] OR \"PD-L1\"[tiab]) AND (biomarker*[tiab] OR \"tumor microenvironment\"[MeSH] OR \"immune infiltrat*\"[tiab] OR \"gene expression\"[tiab]) AND (\"Clinical Trial\"[pt] OR \"Randomized Controlled Trial\"[pt] OR \"Clinical Trial, Phase II\"[pt] OR \"Clinical Trial, Phase III\"[pt]) AND 2018:2026[dp] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "B1f": {
+   "layer": "B",
+   "n_total": 668,
+   "n_retrieved": 100,
+   "equation": "(\"tumor microenvironment\"[MeSH] OR \"immune microenvironment\"[tiab] OR \"immune evasion\"[tiab] OR \"immune escape\"[tiab] OR immunosuppressi*[tiab]) AND (\"prostate cancer\"[tiab] OR urothelial[tiab] OR \"bladder cancer\"[tiab] OR \"renal cell carcinoma\"[tiab]) AND (spatial[tiab] OR \"single-cell\"[tiab] OR \"multi-omics\"[tiab] OR \"artificial intelligence\"[tiab] OR \"deep learning\"[tiab] OR \"digital pathology\"[tiab]) AND (immunohistochemistry[tiab] OR \"flow cytometry\"[tiab] OR multiplex[tiab] OR \"mass cytometry\"[tiab] OR \"validation cohort\"[tiab] OR \"independent cohort\"[tiab] OR \"tissue microarray\"[tiab] OR \"patient samples\"[tiab] OR \"tumor samples\"[tiab] OR \"tumour samples\"[tiab] OR \"clinical trial\"[tiab] OR \"immune checkpoint inhibitor*\"[tiab] OR \"single-cell RNA\"[tiab] OR \"spatial transcriptom*\"[tiab]) AND 2020:2026[dp] NOT Review[pt] NOT (animals[MeSH] NOT humans[MeSH]) NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "B2f": {
+   "layer": "B",
+   "n_total": 201,
+   "n_retrieved": 100,
+   "equation": "(\"tumor microenvironment\"[MeSH] OR \"immune microenvironment\"[tiab] OR \"immune evasion\"[tiab]) AND (\"prostate cancer\"[tiab] OR urothelial[tiab] OR \"bladder cancer\"[tiab] OR \"renal cell carcinoma\"[tiab]) AND (immunotherap*[tiab] OR \"PD-1\"[tiab] OR \"PD-L1\"[tiab]) AND (resistan*[tiab] OR refractory[tiab] OR nonrespon*[tiab]) AND (immunohistochemistry[tiab] OR \"flow cytometry\"[tiab] OR multiplex[tiab] OR \"mass cytometry\"[tiab] OR \"validation cohort\"[tiab] OR \"independent cohort\"[tiab] OR \"tissue microarray\"[tiab] OR \"patient samples\"[tiab] OR \"tumor samples\"[tiab] OR \"tumour samples\"[tiab] OR \"clinical trial\"[tiab] OR \"immune checkpoint inhibitor*\"[tiab] OR \"single-cell RNA\"[tiab] OR \"spatial transcriptom*\"[tiab]) AND 2020:2026[dp] NOT Review[pt] NOT (animals[MeSH] NOT humans[MeSH]) NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "C1f": {
+   "layer": "C",
+   "n_total": 736,
+   "n_retrieved": 30,
+   "equation": "(\"tumor microenvironment\"[MeSH] OR \"immune microenvironment\"[tiab] OR \"immune evasion\"[tiab] OR \"immune escape\"[tiab] OR immunosuppressi*[tiab]) AND (\"prostate cancer\"[tiab] OR urothelial[tiab] OR \"bladder cancer\"[tiab] OR \"renal cell carcinoma\"[tiab]) AND Review[pt] AND 2023:2026[dp] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  }
+ },
+ "unique_pmids_with_overlap": 434,
+ "unique_records_after_doi_dedup": 434,
+ "duplicates_by_doi": [],
+ "without_metadata": [],
+ "without_doi": 2,
+ "without_abstract": 0,
+ "preprints": [
+  "38979334"
+ ],
+ "retracted": [
+  "38488671"
+ ]
+}

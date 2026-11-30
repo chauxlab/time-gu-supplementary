@@ -1,0 +1,18 @@
+{
+ "date": "2026-11-16",
+ "seeds": [
+  {
+   "doi": "10.1016/j.critrevonc.2026.105575",
+   "oa_id": "https://openalex.org/W7211971044",
+   "references_in_openalex": 66,
+   "cited_by": 0
+  }
+ ],
+ "unique_references_in_openalex": 66,
+ "resolved": 66,
+ "already_captured_n": 3,
+ "new_with_pmid": 63,
+ "new_without_pmid": 0,
+ "preprints": [],
+ "retracted": []
+}

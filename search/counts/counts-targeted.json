@@ -1,0 +1,57 @@
+{
+ "date": "2026-11-16",
+ "queries": {
+  "X01a": {
+   "claim": "X01",
+   "description": "PD-L1 and TMB as predictors: meta-analyses, systematic reviews and trials",
+   "n_total": 120,
+   "n_retrieved": 40,
+   "equation": "(\"prostate cancer\"[tiab] OR \"prostatic neoplasms\"[MeSH] OR urothelial[tiab] OR \"bladder cancer\"[tiab] OR \"renal cell carcinoma\"[tiab] OR \"kidney neoplasms\"[MeSH]) AND (\"PD-L1\"[tiab] OR \"tumor mutational burden\"[tiab] OR \"tumour mutational burden\"[tiab]) AND (predict*[tiab] OR biomarker*[tiab]) AND (immunotherap*[tiab] OR \"immune checkpoint\"[tiab] OR \"PD-1\"[tiab] OR \"PD-L1\"[tiab] OR pembrolizumab[tiab] OR nivolumab[tiab] OR atezolizumab[tiab]) AND (\"Meta-Analysis\"[pt] OR \"Systematic Review\"[pt] OR \"Clinical Trial\"[pt]) AND 2015:2026[dp] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "X02a": {
+   "claim": "X02",
+   "description": "Immunologically cold prostate cancer: microenvironment and response",
+   "n_total": 236,
+   "n_retrieved": 30,
+   "equation": "(\"prostate cancer\"[tiab] OR \"prostatic neoplasms\"[MeSH]) AND (\"immunologically cold\"[tiab] OR \"cold tumor\"[tiab] OR \"immune desert\"[tiab] OR \"immune-excluded\"[tiab] OR \"myeloid-derived suppressor\"[tiab]) AND (immunotherap*[tiab] OR \"immune checkpoint\"[tiab] OR \"PD-1\"[tiab] OR \"PD-L1\"[tiab] OR pembrolizumab[tiab] OR nivolumab[tiab] OR atezolizumab[tiab]) AND 2015:2026[dp] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "X02b": {
+   "claim": "X02",
+   "description": "Prostate cancer: responding subgroups (contrast)",
+   "n_total": 429,
+   "n_retrieved": 40,
+   "equation": "(\"prostate cancer\"[tiab] OR \"prostatic neoplasms\"[MeSH]) AND (immunotherap*[tiab] OR \"immune checkpoint\"[tiab] OR \"PD-1\"[tiab] OR \"PD-L1\"[tiab] OR pembrolizumab[tiab] OR nivolumab[tiab] OR atezolizumab[tiab]) AND (\"mismatch repair\"[tiab] OR \"MSI-H\"[tiab] OR \"microsatellite instability\"[tiab] OR CDK12[tiab] OR hypermutat*[tiab] OR \"sipuleucel-T\"[tiab]) AND 2015:2026[dp] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "X03a": {
+   "claim": "X03",
+   "description": "Clear cell carcinoma: CD8 infiltrate, prognosis and response",
+   "n_total": 294,
+   "n_retrieved": 40,
+   "equation": "(\"renal cell carcinoma\"[tiab] OR \"clear cell renal\"[tiab]) AND (CD8[tiab]) AND (infiltrat*[tiab]) AND (prognos*[tiab] OR survival[tiab] OR response[tiab]) AND (immunotherap*[tiab] OR \"immune checkpoint\"[tiab] OR \"PD-1\"[tiab] OR \"PD-L1\"[tiab] OR pembrolizumab[tiab] OR nivolumab[tiab] OR atezolizumab[tiab] OR TCF1[tiab] OR exhaust*[tiab]) AND 2015:2026[dp] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "X04a": {
+   "claim": "X04",
+   "description": "Urothelial carcinoma: TGF-β, T-cell exclusion and resistance to PD-L1 blockade",
+   "n_total": 33,
+   "n_retrieved": 30,
+   "equation": "(urothelial[tiab] OR \"bladder cancer\"[tiab] OR \"bladder neoplasms\"[MeSH]) AND (\"TGF-beta\"[tiab] OR \"TGF-β\"[tiab] OR TGFβ[tiab] OR \"transforming growth factor\"[tiab]) AND (exclusion[tiab] OR excluded[tiab] OR resistan*[tiab] OR nonrespon*[tiab]) AND (immunotherap*[tiab] OR \"immune checkpoint\"[tiab] OR \"PD-1\"[tiab] OR \"PD-L1\"[tiab] OR pembrolizumab[tiab] OR nivolumab[tiab] OR atezolizumab[tiab]) AND 2015:2026[dp] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  },
+  "X04b": {
+   "claim": "X04",
+   "description": "Title search for a known primary source (Mariathasan 2018)",
+   "n_total": 1,
+   "n_retrieved": 1,
+   "equation": "TGFβ attenuates tumour response to PD-L1 blockade by contributing to exclusion of T cells[ti]"
+  },
+  "X05a": {
+   "claim": "X05",
+   "description": "GU: spatial, multi-omic or AI signatures versus PD-L1/TMB with external validation",
+   "n_total": 19,
+   "n_retrieved": 19,
+   "equation": "(\"prostate cancer\"[tiab] OR \"prostatic neoplasms\"[MeSH] OR urothelial[tiab] OR \"bladder cancer\"[tiab] OR \"renal cell carcinoma\"[tiab] OR \"kidney neoplasms\"[MeSH]) AND (spatial[tiab] OR \"single-cell\"[tiab] OR multiomic*[tiab] OR \"multi-omics\"[tiab] OR \"artificial intelligence\"[tiab] OR \"deep learning\"[tiab] OR \"machine learning\"[tiab]) AND (immunotherap*[tiab] OR \"immune checkpoint\"[tiab] OR \"PD-1\"[tiab] OR \"PD-L1\"[tiab] OR pembrolizumab[tiab] OR nivolumab[tiab] OR atezolizumab[tiab]) AND (\"external validation\"[tiab] OR \"independent cohort\"[tiab] OR \"validation cohort\"[tiab] OR \"independent validation\"[tiab]) AND (\"PD-L1\"[tiab] OR \"tumor mutational burden\"[tiab]) AND 2015:2026[dp] NOT Review[pt] NOT (Editorial[pt] OR Comment[pt] OR \"Published Erratum\"[pt] OR Letter[pt] OR News[pt])"
+  }
+ },
+ "unique": 194,
+ "new": 164,
+ "already_captured": 30
+}

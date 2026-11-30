@@ -1,0 +1,75 @@
+{
+ "date": "2026-11-17",
+ "queries": {
+  "T01": {
+   "gap": "L1",
+   "description": "urothelial TMB/PD-L1 interaction",
+   "n_total": 17,
+   "n_listed": 17,
+   "parameters": {
+    "query.cond": "urothelial carcinoma OR bladder cancer",
+    "query.term": "(biomarker OR \"tumor mutational burden\") AND (pembrolizumab OR nivolumab OR atezolizumab OR durvalumab OR avelumab) AND randomized"
+   }
+  },
+  "T02": {
+   "gap": "L2",
+   "description": "renal functional CD8 / immunofluorescence biomarker",
+   "n_total": 40,
+   "n_listed": 25,
+   "parameters": {
+    "query.cond": "renal cell carcinoma",
+    "query.term": "(\"CD8\" OR immunofluorescence OR exhausted OR \"biomarker-driven\") AND (nivolumab OR pembrolizumab OR immunotherapy)"
+   }
+  },
+  "T03": {
+   "gap": "L3",
+   "description": "urothelial and TGF-β",
+   "n_total": 6,
+   "n_listed": 6,
+   "parameters": {
+    "query.cond": "urothelial carcinoma OR bladder cancer",
+    "query.term": "TGF OR \"TGF-beta\" OR \"transforming growth factor\""
+   }
+  },
+  "T04": {
+   "gap": "L4",
+   "description": "acquired resistance with biopsy at progression",
+   "n_total": 1,
+   "n_listed": 1,
+   "parameters": {
+    "query.cond": "renal cell carcinoma OR urothelial carcinoma",
+    "query.term": "(\"biopsy at progression\" OR \"serial biopsies\" OR \"paired biopsies\") AND (\"checkpoint\" OR immunotherapy)"
+   }
+  },
+  "T05": {
+   "gap": "L5",
+   "description": "bladder and spatial profiling",
+   "n_total": 13,
+   "n_listed": 13,
+   "parameters": {
+    "query.cond": "bladder cancer OR urothelial carcinoma",
+    "query.term": "spatial OR \"spatial transcriptomics\" OR \"multiplex immunofluorescence\""
+   }
+  },
+  "T06": {
+   "gap": "L6",
+   "description": "prostate dMMR/MSI-H and immunotherapy",
+   "n_total": 14,
+   "n_listed": 14,
+   "parameters": {
+    "query.cond": "prostate cancer",
+    "query.term": "(\"mismatch repair\" OR MSI-H OR \"microsatellite instability\") AND (pembrolizumab OR nivolumab OR immunotherapy OR checkpoint)"
+   }
+  },
+  "T07": {
+   "gap": "L6",
+   "description": "prostate anti-PD-1 plus androgen deprivation",
+   "n_total": 27,
+   "n_listed": 25,
+   "parameters": {
+    "query.cond": "prostate cancer",
+    "query.term": "(androgen deprivation OR ADT) AND (pembrolizumab OR nivolumab OR cemiplimab OR \"PD-1\")"
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+pmid,doi,origin,title,notices
+39663448,10.1038/s41586-024-08305-z,candidates-phase2.csv,Neutralizing GDF-15 can overcome anti-PD-1 and anti-PD-L1 resistance in solid tumours.,ERRATUM:40000750
+34124132,10.3389/fsurg.2021.636791,candidates-phase2.csv,Risk of Urinary Bladder Cancer in Patients With Inflammatory Bowel Diseases: A Meta-Analysis.,ERRATUM:36311936
+39097413,10.1136/jitc-2024-009474,candidates-phase2.csv,"Phase I studies of davoceticept (ALPN-202), a PD-L1-dependent CD28 co-stimulator and dual PD-L1/CTLA-4 inhibit",ERRATUM:39414326
+29867230,10.1038/s41591-018-0053-3,candidates-phase2.csv,Clinical activity and molecular correlates of response to atezolizumab alone or in combination with bevacizuma,ERRATUM:30291359
+31686036,10.1038/s41591-019-0628-7,candidates-phase2.csv,Clinical efficacy and biomarker analysis of neoadjuvant atezolizumab in operable urothelial carcinoma in the A,ERRATUM:32555515 | ERRATUM:36944799
+41701948,10.1097/ju.0000000000004993,candidates-phase2.csv,"Efficacy, Safety, and Biomarker Analysis of Toripalimab Monoclonal Antibody Combined With Gemcitabine and Cisp",ERRATUM:43001677
+30179225,10.1172/jci121924,candidates-phase2.csv,Immunogenomic analyses associate immunological alterations with mismatch repair defects in prostate cancer.,ERRATUM:30382943
+40211000,10.1038/s43587-025-00842-0,candidates-phase2.csv,Single-cell and spatial RNA sequencing identify divergent microenvironments and progression signatures in earl,ERRATUM:40355759
+36646679,10.1038/s41419-023-05566-w,candidates-phase2.csv,Single-cell RNA-seq integrated with multi-omics reveals SERPINE2 as a target for metastasis in advanced renal ,ERRATUM:41876448
+39367493,10.1186/s12967-024-05685-8,candidates-phase2.csv,Multi-omics analysis unveils the predictive value of IGF2BP3/SPHK1 signaling in cancer stem cells for prognosi,ERRATUM:40814125
+40993629,10.1186/s12967-025-07033-w,candidates-phase2.csv,CCDC137 knockdown suppresses bladder cancer progression by downregulating SCD.,ERRATUM:41188919
+38355278,10.1136/jitc-2023-008226,candidates-phase2.csv,Targeting oxidative phosphorylation to increase the efficacy of immune-combination therapy in renal cell carci,ERRATUM:38448039
+38488671,10.1002/tox.24190,candidates-phase2.csv,RETRACTED: Exploring the tumor microenvironment: Chemokine-related genes and immunotherapy/chemotherapy respon,RETRACTED:39584602 | RETRACTED:publication_type | TITLE:RETRACTED: Exploring the tumor microenvi
+39223527,10.1186/s12943-024-02095-8,candidates-phase2.csv,"Programmed death receptor (PD-)1/PD-ligand (L)1 in urological cancers : the ""all-around warrior"" in immunother",ERRATUM:39272176
+21248752,10.1038/nature09639,citation-tracking.csv,Exome sequencing identifies frequent mutation of the SWI/SNF complex gene PBRM1 in renal carcinoma.,ERRATUM:Nature. 2012 Apr 5;484(7392):130
+39915003,10.1136/jitc-2024-010311,citation-tracking.csv,Tumor mutational burden and survival on immune checkpoint inhibition in >8000 patients across 24 cancer types.,ERRATUM:40032604
+37783966,10.1038/s41591-023-02568-1,targeted-candidates.csv,Gemcitabine and cisplatin plus nivolumab as organ-sparing treatment for muscle-invasive bladder cancer: a phas,ERRATUM:38242983
+33106940,10.1007/s00345-020-03497-1,targeted-candidates.csv,Immunotherapy in prostate cancer: new horizon of hurdles and hopes.,ERRATUM:34643774
+35832625,10.1016/j.csbj.2022.06.046,targeted-candidates.csv,Identifies microtubule-binding protein CSPP1 as a novel cancer biomarker associated with ferroptosis and tumor,ERRATUM:38022700
+39035192,10.1016/j.jncc.2023.08.003,targeted-candidates.csv,"Tumor microenvironment-based signatures distinguish intratumoral heterogeneity, prognosis, and immunogenomic f",EXPRESSION_OF_CONCERN:39282590

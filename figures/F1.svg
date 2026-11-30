@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 540" width="1220" height="540" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="610" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Chain of inference from alteration to biomarker-guided selection</text>
+<rect x="40" y="60" width="225" height="290" rx="8" fill="#eef3f8" stroke="#2b5a86" stroke-width="2"/>
+<text x="52" y="86" font-size="14" font-weight="bold" fill="#111"><tspan x="52">1. Alteration →</tspan><tspan x="52" dy="17">microenvironment phenotype</tspan></text>
+<text x="52" y="144" font-size="13" fill="#222">PBRM1 and 9p21.3: infiltration</text>
+<text x="52" y="164" font-size="13" fill="#222">(renal) [10]</text>
+<text x="52" y="184" font-size="13" fill="#222">FGFR3: fewer T cells</text>
+<text x="52" y="204" font-size="13" fill="#222">(urothelial) [28]</text>
+<text x="52" y="224" font-size="13" fill="#222">dMMR: more immune transcripts</text>
+<text x="52" y="244" font-size="13" fill="#222">(prostate) [35]</text>
+<rect x="52" y="284" width="201" height="52" rx="6" fill="#ffffff" stroke="#2b5a86" stroke-width="1.5"/>
+<text x="152.5" y="314" text-anchor="middle" font-size="12" font-weight="bold" fill="#111"><tspan x="152.5" dy="0">Association</tspan></text>
+<line x1="268" y1="205.0" x2="341" y2="205.0" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="345" y="60" width="225" height="290" rx="8" fill="#eef3f8" stroke="#2b5a86" stroke-width="2"/>
+<text x="357" y="86" font-size="14" font-weight="bold" fill="#111"><tspan x="357">2. Microenvironment →</tspan><tspan x="357" dy="17">response to blockade</tspan></text>
+<text x="357" y="144" font-size="13" fill="#222">TGF-β stromal exclusion</text>
+<text x="357" y="164" font-size="13" fill="#222">(urothelial) [11, 40]</text>
+<text x="357" y="184" font-size="13" fill="#222">IFN-γ myeloid program</text>
+<text x="357" y="204" font-size="13" fill="#222">(renal) [17]</text>
+<text x="357" y="224" font-size="13" fill="#222">CD8+ functional state</text>
+<text x="357" y="244" font-size="13" fill="#222">(renal) [51, 52]</text>
+<rect x="357" y="284" width="201" height="52" rx="6" fill="#ffffff" stroke="#2b5a86" stroke-width="1.5"/>
+<text x="457.5" y="305" text-anchor="middle" font-size="12" font-weight="bold" fill="#111"><tspan x="457.5" dy="0">Association; murine data</tspan><tspan x="457.5" dy="15">for TGF-β</tspan></text>
+<line x1="573" y1="205.0" x2="646" y2="205.0" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="650" y="60" width="225" height="290" rx="8" fill="#eef3f8" stroke="#2b5a86" stroke-width="2"/>
+<text x="662" y="86" font-size="14" font-weight="bold" fill="#111"><tspan x="662">3. Response →</tspan><tspan x="662" dy="17">clinical implication</tspan></text>
+<text x="662" y="144" font-size="13" fill="#222">dMMR and response (prostate)</text>
+<text x="662" y="164" font-size="13" fill="#222">[36, 37, 38]</text>
+<text x="662" y="184" font-size="13" fill="#222">Molecular subtypes and benefit</text>
+<text x="662" y="204" font-size="13" fill="#222">versus standard care</text>
+<text x="662" y="224" font-size="13" fill="#222">(urothelial) [20]</text>
+<rect x="662" y="284" width="201" height="52" rx="6" fill="#ffffff" stroke="#2b5a86" stroke-width="1.5"/>
+<text x="762.5" y="305" text-anchor="middle" font-size="12" font-weight="bold" fill="#111"><tspan x="762.5" dy="0">Association (series,</tspan><tspan x="762.5" dy="15">retrospective analyses)</tspan></text>
+<line x1="878" y1="205.0" x2="951" y2="205.0" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="955" y="60" width="225" height="290" rx="8" fill="#f6eeee" stroke="#8a2b2b" stroke-width="4"/>
+<text x="967" y="86" font-size="14" font-weight="bold" fill="#111"><tspan x="967">4. Selection by biomarker →</tspan><tspan x="967" dy="17">outcome</tspan></text>
+<text x="967" y="144" font-size="13" fill="#222">Bulk inflammation signature</text>
+<text x="967" y="164" font-size="13" fill="#222">failed prospectively [54]</text>
+<text x="967" y="184" font-size="13" fill="#222">No benefit in unselected</text>
+<text x="967" y="204" font-size="13" fill="#222">prostate cancer [6]</text>
+<text x="967" y="224" font-size="13" fill="#222">dMMR: observational support</text>
+<text x="967" y="244" font-size="13" fill="#222">only</text>
+<rect x="967" y="284" width="201" height="52" rx="6" fill="#ffffff" stroke="#8a2b2b" stroke-width="3"/>
+<text x="1067.5" y="305" text-anchor="middle" font-size="12" font-weight="bold" fill="#111"><tspan x="1067.5" dy="0">Direct evidence, negative;</tspan><tspan x="1067.5" dy="15">observational for dMMR</tspan></text>
+<rect x="40" y="380" width="225" height="92" rx="8" fill="#ffffff" stroke="#555" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="52" y="404" font-size="13" font-weight="bold" fill="#111">Mechanism of the alteration</text>
+<text x="52" y="424" font-size="13" fill="#222">Not addressed in the studies</text><text x="52" y="442" font-size="13" fill="#222">reviewed</text>
+<text x="52" y="462" font-size="12" font-weight="bold" fill="#111">Hypothesis</text>
+<line x1="152.5" y1="352" x2="152.5" y2="378" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="345" y="392" font-size="13" font-weight="bold" fill="#111">Level of support</text>
+<rect x="345" y="406" width="34" height="18" rx="3" fill="#eef3f8" stroke="#2b5a86" stroke-width="2"/><text x="389" y="420" font-size="13" fill="#222">Association: observed in treated or untreated cohorts; prognosis and prediction not separated</text>
+<rect x="345" y="432" width="34" height="18" rx="3" fill="#f6eeee" stroke="#8a2b2b" stroke-width="4"/><text x="389" y="446" font-size="13" fill="#222">Direct evidence: randomized or prospective comparison (here, negative for selection)</text>
+<rect x="345" y="458" width="34" height="18" rx="3" fill="#ffffff" stroke="#555" stroke-width="2" stroke-dasharray="5 3"/><text x="389" y="472" font-size="13" fill="#222">Hypothesis: not tested, or tested only in mouse or in vitro models</text>
+<text x="345" y="504" font-size="12" fill="#444">Numbers in brackets refer to the reference list.</text>
+</svg>
