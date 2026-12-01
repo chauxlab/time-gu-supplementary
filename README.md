@@ -2,7 +2,7 @@
 
 Supplementary material for a narrative critical review by Alcides Chaux, prepared for submission to *Biomedicines* (MDPI). Table S1 gives the search equations, counts and selection flow; the folders below hold the records behind them.
 
-Archived version 1.0.0: https://doi.org/10.5281/zenodo.24692458
+Archived in Zenodo (DOI resolving to the latest version): https://doi.org/10.5281/zenodo.24692457
 
 | Path | Content |
 |---|---|

@@ -92,3 +92,14 @@ Searched 2026-11-17; up to 25 records per search; relevance judged by title.
 - PubMed was queried through the NCBI E-utilities and Europe PMC through its public REST service; the 100-record caps follow the order returned on the date shown, so the selection of capped layers can change over time. The lists of retrieved records are in `search/records/`.
 - The number of records per layer is the total returned by the source on the search date.
 - The selection of the 98 studies used title, a fragment of the abstract and the study design; it was made with the assistance of an artificial intelligence tool (see Methods).
+
+## Additional targeted searches (30 November 2026)
+
+PubMed (E-utilities). These records are in addition to the counts above; full texts were obtained.
+
+| Query | Record cited |
+|---|---|
+| `KEYNOTE-641 pembrolizumab enzalutamide` | doi:10.1016/j.annonc.2025.05.007 |
+| `KEYNOTE-921 pembrolizumab docetaxel` | doi:10.1200/JCO-24-01283 |
+| `CheckMate 7DX nivolumab docetaxel` | doi:10.1016/S1470-2045(25)00566-2 |
+| `FDA Approval Summary[ti] AND pembrolizumab[ti] AND (microsatellite[ti] OR "mutational burden"[ti])` | doi:10.1158/1078-0432.CCR-18-4070; doi:10.1158/1078-0432.CCR-21-0327 |
