@@ -945,6 +945,36 @@ N1  - Ref. 27
 ER  - 
 
 TY  - JOUR
+ID  - E-105
+AU  - Lyu, A.
+AU  - Fan, Z.
+AU  - Clark, M.
+AU  - Lea, A.
+AU  - Luong, D.
+AU  - Setayesh, A.
+AU  - Starzinski, A.
+AU  - Wolters, R.
+AU  - Arias-Badia, M.
+AU  - Allaire, K.
+AU  - Wu, K.
+AU  - Gurunathan, V.
+AU  - Valderrábano, L.
+AU  - Wei, X. X.
+AU  - Miller, R. A.
+AU  - Van Allen, E. M.
+AU  - Fong, L.
+TI  - Evolution of myeloid-mediated immunotherapy resistance in prostate cancer.
+JO  - Nature
+PY  - 2025
+VL  - 637
+IS  - 8048
+SP  - 1207-1217
+DO  - 10.1038/s41586-024-08290-3
+AN  - 39633050
+N1  - Ref. 28
+ER  - 
+
+TY  - JOUR
 ID  - E-063
 AU  - Braun, D. A.
 AU  - Street, K.
@@ -989,7 +1019,7 @@ IS  - 5
 SP  - 632-648.e8
 DO  - 10.1016/j.ccell.2021.02.013
 AN  - 33711273
-N1  - Ref. 28
+N1  - Ref. 29
 ER  - 
 
 TY  - JOUR
@@ -1018,7 +1048,32 @@ IS  - 6
 SP  - e008613
 DO  - 10.1136/jitc-2023-008613
 AN  - 38908856
-N1  - Ref. 29
+N1  - Ref. 30
+ER  - 
+
+TY  - JOUR
+ID  - E-107
+AU  - Xu, W.
+AU  - Lu, J.
+AU  - Tian, X.
+AU  - Ye, S.
+AU  - Wei, S.
+AU  - Wang, J.
+AU  - Anwaier, A.
+AU  - Qu, Y.
+AU  - Liu, W.
+AU  - Chang, K.
+AU  - Zhang, H.
+AU  - Ye, D.
+TI  - Unveiling the impact of tertiary lymphoid structures on immunotherapeutic responses of clear cell renal cell carcinoma.
+JO  - MedComm
+PY  - 2024
+VL  - 5
+IS  - 1
+SP  - e461
+DO  - 10.1002/mco2.461
+AN  - 38222314
+N1  - Ref. 31
 ER  - 
 
 TY  - JOUR
@@ -1047,7 +1102,7 @@ IS  - 7
 SP  - 25
 DO  - 10.32604/or.2026.077808
 AN  - 42358824
-N1  - Ref. 30
+N1  - Ref. 32
 ER  - 
 
 TY  - JOUR
@@ -1067,7 +1122,1842 @@ IS  - 9
 SP  - e006643
 DO  - 10.1136/jitc-2022-006643
 AN  - 37777251
-N1  - Ref. 31
+N1  - Ref. 33
+ER  - 
+
+TY  - JOUR
+ID  - E-103
+AU  - Komura, K.
+AU  - Hirosuna, K.
+AU  - Tokushige, S.
+AU  - Tsujino, T.
+AU  - Nishimura, K.
+AU  - Ishida, M.
+AU  - Hayashi, T.
+AU  - Ura, A.
+AU  - Ohno, T.
+AU  - Yamazaki, S.
+AU  - Nakamori, K.
+AU  - Kinoshita, S.
+AU  - Maenosono, R.
+AU  - Ajiro, M.
+AU  - Yoshikawa, Y.
+AU  - Takai, T.
+AU  - Tsutsumi, T.
+AU  - Taniguchi, K.
+AU  - Tanaka, T.
+AU  - Takahara, K.
+AU  - Konuma, T.
+AU  - Inamoto, T.
+AU  - Hirose, Y.
+AU  - Ono, F.
+AU  - Shiraishi, Y.
+AU  - Yoshimi, A.
+AU  - Azuma, H.
+TI  - The Impact of FGFR3 Alterations on the Tumor Microenvironment and the Efficacy of Immune Checkpoint Inhibitors in Bladder Cancer.
+JO  - Molecular cancer
+PY  - 2023
+VL  - 22
+IS  - 1
+SP  - 185
+DO  - 10.1186/s12943-023-01897-6
+AN  - 37980528
+N1  - Ref. 34
+ER  - 
+
+TY  - JOUR
+ID  - E-104
+AU  - Robertson, A. G.
+AU  - Meghani, K.
+AU  - Cooley, L. F.
+AU  - McLaughlin, K. A.
+AU  - Fall, L. A.
+AU  - Yu, Y.
+AU  - Castro, M. A. A.
+AU  - Groeneveld, C. S.
+AU  - de Reyniès, A.
+AU  - Nazarov, V. I.
+AU  - Tsvetkov, V. O.
+AU  - Choy, B.
+AU  - Raggi, D.
+AU  - Marandino, L.
+AU  - Montorsi, F.
+AU  - Powles, T.
+AU  - Necchi, A.
+AU  - Meeks, J. J.
+TI  - Expression-based subtypes define pathologic response to neoadjuvant immune-checkpoint inhibitors in muscle-invasive bladder cancer.
+JO  - Nature communications
+PY  - 2023
+VL  - 14
+IS  - 1
+SP  - 2126
+DO  - 10.1038/s41467-023-37568-9
+AN  - 37105962
+N1  - Ref. 35
+ER  - 
+
+TY  - JOUR
+ID  - E-023
+AU  - Debatin, N. F.
+AU  - Bady, E.
+AU  - Mandelkow, T.
+AU  - Huang, Z.
+AU  - Lurati, M. C. J.
+AU  - Raedler, J. B.
+AU  - Müller, J. H.
+AU  - Vettorazzi, E.
+AU  - Plage, H.
+AU  - Samtleben, H.
+AU  - Klatte, T.
+AU  - Hofbauer, S.
+AU  - Elezkurtaj, S.
+AU  - Furlano, K.
+AU  - Weinberger, S.
+AU  - Giacomo Bruch, P.
+AU  - Horst, D.
+AU  - Roßner, F.
+AU  - Schallenberg, S.
+AU  - Marx, A. H.
+AU  - Fisch, M.
+AU  - Rink, M.
+AU  - Slojewski, M.
+AU  - Kaczmarek, K.
+AU  - Ecke, T. H.
+AU  - Hallmann, S.
+AU  - Koch, S.
+AU  - Adamini, N.
+AU  - Lennartz, M.
+AU  - Minner, S.
+AU  - Simon, R.
+AU  - Sauter, G.
+AU  - Zecha, H.
+AU  - Schlomm, T.
+AU  - Blessin, N. C.
+TI  - Prognostic Impact and Spatial Interplay of Immune Cells in Urothelial Cancer.
+JO  - European urology
+PY  - 2024
+VL  - 86
+IS  - 1
+SP  - 42-51
+DO  - 10.1016/j.eururo.2024.01.023
+AN  - 38383257
+N1  - Ref. 36
+ER  - 
+
+TY  - JOUR
+ID  - E-020
+AU  - Hawley, J. E.
+AU  - Obradovic, A. Z.
+AU  - Dallos, M. C.
+AU  - Lim, E. A.
+AU  - Runcie, K.
+AU  - Ager, C. R.
+AU  - McKiernan, J.
+AU  - Anderson, C. B.
+AU  - Decastro, G. J.
+AU  - Weintraub, J.
+AU  - Virk, R.
+AU  - Lowy, I.
+AU  - Hu, J.
+AU  - Chaimowitz, M. G.
+AU  - Guo, X. V.
+AU  - Zhang, Y.
+AU  - Haffner, M. C.
+AU  - Worley, J.
+AU  - Stein, M. N.
+AU  - Califano, A.
+AU  - Drake, C. G.
+TI  - Anti-PD-1 immunotherapy with androgen deprivation therapy induces robust immune infiltration in metastatic castration-sensitive prostate cancer.
+JO  - Cancer cell
+PY  - 2023
+VL  - 41
+IS  - 11
+SP  - 1972-1988.e5
+DO  - 10.1016/j.ccell.2023.10.006
+AN  - 37922910
+N1  - Ref. 37
+ER  - 
+
+TY  - JOUR
+ID  - E-008
+AU  - Motzer, R. J.
+AU  - Robbins, P. B.
+AU  - Powles, T.
+AU  - Albiges, L.
+AU  - Haanen, J. B.
+AU  - Larkin, J.
+AU  - Mu, X. J.
+AU  - Ching, K. A.
+AU  - Uemura, M.
+AU  - Pal, S. K.
+AU  - Alekseev, B.
+AU  - Gravis, G.
+AU  - Campbell, M. T.
+AU  - Penkov, K.
+AU  - Lee, J. L.
+AU  - Hariharan, S.
+AU  - Wang, X.
+AU  - Zhang, W.
+AU  - Wang, J.
+AU  - Chudnovsky, A.
+AU  - di Pietro, A.
+AU  - Donahue, A. C.
+AU  - Choueiri, T. K.
+TI  - Avelumab plus axitinib versus sunitinib in advanced renal cell carcinoma: biomarker analysis of the phase 3 JAVELIN Renal 101 trial.
+JO  - Nature medicine
+PY  - 2020
+VL  - 26
+IS  - 11
+SP  - 1733-1741
+DO  - 10.1038/s41591-020-1044-8
+AN  - 32895571
+N1  - Ref. 38
+ER  - 
+
+TY  - JOUR
+ID  - E-007
+AU  - McDermott, D. F.
+AU  - Huseni, M. A.
+AU  - Atkins, M. B.
+AU  - Motzer, R. J.
+AU  - Rini, B. I.
+AU  - Escudier, B.
+AU  - Fong, L.
+AU  - Joseph, R. W.
+AU  - Pal, S. K.
+AU  - Reeves, J. A.
+AU  - Sznol, M.
+AU  - Hainsworth, J.
+AU  - Rathmell, W. K.
+AU  - Stadler, W. M.
+AU  - Hutson, T.
+AU  - Gore, M. E.
+AU  - Ravaud, A.
+AU  - Bracarda, S.
+AU  - Suárez, C.
+AU  - Danielli, R.
+AU  - Gruenwald, V.
+AU  - Choueiri, T. K.
+AU  - Nickles, D.
+AU  - Jhunjhunwala, S.
+AU  - Piault-Louis, E.
+AU  - Thobhani, A.
+AU  - Qiu, J.
+AU  - Chen, D. S.
+AU  - Hegde, P. S.
+AU  - Schiff, C.
+AU  - Fine, G. D.
+AU  - Powles, T.
+TI  - Clinical activity and molecular correlates of response to atezolizumab alone or in combination with bevacizumab versus sunitinib in renal cell carcinoma.
+JO  - Nature medicine
+PY  - 2018
+VL  - 24
+IS  - 6
+SP  - 749-757
+DO  - 10.1038/s41591-018-0053-3
+AN  - 29867230
+N1  - Ref. 39
+ER  - 
+
+TY  - JOUR
+ID  - E-014
+AU  - Motzer, R. J.
+AU  - Porta, C.
+AU  - Eto, M.
+AU  - Hutson, T. E.
+AU  - Rha, S. Y.
+AU  - Merchan, J. R.
+AU  - Winquist, E.
+AU  - Gurney, H.
+AU  - Grünwald, V.
+AU  - George, S.
+AU  - Markensohn, J.
+AU  - Burgents, J. E.
+AU  - Cristescu, R.
+AU  - Sachdev, P.
+AU  - Narita, Y.
+AU  - Huang, J.
+AU  - Zhao, Z.
+AU  - Okpara, C. E.
+AU  - Minoshima, Y.
+AU  - Choueiri, T. K.
+TI  - Biomarker analyses from the phase III randomized CLEAR trial: lenvatinib plus pembrolizumab versus sunitinib in advanced renal cell carcinoma.
+JO  - Annals of oncology : official journal of the European Society for Medical Oncology
+PY  - 2025
+VL  - 36
+IS  - 4
+SP  - 375-386
+DO  - 10.1016/j.annonc.2024.12.003
+AN  - 39672382
+N1  - Ref. 40
+ER  - 
+
+TY  - JOUR
+ID  - E-131
+AU  - Motzer, R. J.
+AU  - Tannir, N. M.
+AU  - McDermott, D. F.
+AU  - Arén Frontera, O.
+AU  - Melichar, B.
+AU  - Choueiri, T. K.
+AU  - Plimack, E. R.
+AU  - Barthélémy, P.
+AU  - Porta, C.
+AU  - George, S.
+AU  - Powles, T.
+AU  - Donskov, F.
+AU  - Neiman, V.
+AU  - Kollmannsberger, C. K.
+AU  - Salman, P.
+AU  - Gurney, H.
+AU  - Hawkins, R.
+AU  - Ravaud, A.
+AU  - Grimm, M. O.
+AU  - Bracarda, S.
+AU  - Barrios, C. H.
+AU  - Tomita, Y.
+AU  - Castellano, D.
+AU  - Rini, B. I.
+AU  - Chen, A. C.
+AU  - Mekan, S.
+AU  - McHenry, M. B.
+AU  - Wind-Rotolo, M.
+AU  - Doan, J.
+AU  - Sharma, P.
+AU  - Hammers, H. J.
+AU  - Escudier, B.
+AU  - CheckMate 214 Investigators
+TI  - Nivolumab plus Ipilimumab versus Sunitinib in Advanced Renal-Cell Carcinoma.
+JO  - The New England journal of medicine
+PY  - 2018
+VL  - 378
+IS  - 14
+SP  - 1277-1290
+DO  - 10.1056/NEJMoa1712126
+AN  - 29562145
+N1  - Ref. 41
+ER  - 
+
+TY  - JOUR
+ID  - E-132
+AU  - Carretero-González, A.
+AU  - Lora, D.
+AU  - Martín Sobrino, I.
+AU  - Sáez Sanz, I.
+AU  - Bourlon, M. T.
+AU  - Anido Herranz, U.
+AU  - Martínez Chanzá, N.
+AU  - Castellano, D.
+AU  - de Velasco, G.
+TI  - The Value of PD-L1 Expression as Predictive Biomarker in Metastatic Renal Cell Carcinoma Patients: A Meta-Analysis of Randomized Clinical Trials.
+JO  - Cancers
+PY  - 2020
+VL  - 12
+IS  - 7
+SP  - 1945
+DO  - 10.3390/cancers12071945
+AN  - 32709062
+N1  - Ref. 42
+ER  - 
+
+TY  - JOUR
+ID  - E-033
+AU  - Maiorano, B. A.
+AU  - Di Maio, M.
+AU  - Cerbone, L.
+AU  - Maiello, E.
+AU  - Procopio, G.
+AU  - Roviello, G.
+AU  - MeetURO Group
+TI  - Significance of PD-L1 in Metastatic Urothelial Carcinoma Treated With Immune Checkpoint Inhibitors: A Systematic Review and Meta-Analysis.
+JO  - JAMA network open
+PY  - 2024
+VL  - 7
+IS  - 3
+SP  - e241215
+DO  - 10.1001/jamanetworkopen.2024.1215
+AN  - 38446479
+N1  - Ref. 43
+ER  - 
+
+TY  - JOUR
+ID  - E-133
+AU  - Powles, T.
+AU  - van der Heijden, M. S.
+AU  - Castellano, D.
+AU  - Galsky, M. D.
+AU  - Loriot, Y.
+AU  - Petrylak, D. P.
+AU  - Ogawa, O.
+AU  - Park, S. H.
+AU  - Lee, J. L.
+AU  - De Giorgi, U.
+AU  - Bögemann, M.
+AU  - Bamias, A.
+AU  - Eigl, B. J.
+AU  - Gurney, H.
+AU  - Mukherjee, S. D.
+AU  - Fradet, Y.
+AU  - Skoneczna, I.
+AU  - Tsiatas, M.
+AU  - Novikov, A.
+AU  - Suárez, C.
+AU  - Fay, A. P.
+AU  - Duran, I.
+AU  - Necchi, A.
+AU  - Wildsmith, S.
+AU  - He, P.
+AU  - Angra, N.
+AU  - Gupta, A. K.
+AU  - Levin, W.
+AU  - Bellmunt, J.
+AU  - DANUBE study investigators
+TI  - Durvalumab alone and durvalumab plus tremelimumab versus chemotherapy in previously untreated patients with unresectable, locally advanced or metastatic urothelial carcinoma (DANUBE): a randomised, open-label, multicentre, phase 3 trial.
+JO  - The Lancet. Oncology
+PY  - 2020
+VL  - 21
+IS  - 12
+SP  - 1574-1588
+DO  - 10.1016/S1470-2045(20)30541-6
+AN  - 32971005
+N1  - Ref. 44
+ER  - 
+
+TY  - JOUR
+ID  - E-137
+AU  - Mamede, I.
+AU  - Silva, C.
+AU  - Alves, A. C.
+AU  - Oliveira, J. P.
+AU  - Maia, M.
+AU  - Liz, C. D.
+AU  - Oliveira, A. C.
+TI  - Adjuvant Immunotherapy in High-Risk Muscle-Invasive Urothelial Cancer: An Updated Meta-Analysis of Randomized Controlled Trials.
+JO  - Clinical genitourinary cancer
+PY  - 2025
+VL  - 23
+IS  - 1
+SP  - 102288
+DO  - 10.1016/j.clgc.2024.102288
+AN  - 39732134
+N1  - Ref. 45
+ER  - 
+
+TY  - JOUR
+ID  - E-036
+AU  - Wang, Z.
+AU  - Huang, D.
+AU  - Li, S.
+AU  - Ke, L.
+TI  - Role of tumor mutational burden in patients with urothelial carcinoma treated with immune checkpoint inhibitors: a systematic review and meta-analysis.
+JO  - Frontiers in immunology
+PY  - 2025
+VL  - 16
+SP  - 1592761
+DO  - 10.3389/fimmu.2025.1592761
+AN  - 40491916
+N1  - Ref. 46
+ER  - 
+
+TY  - JOUR
+ID  - E-032
+AU  - Gandara, D. R.
+AU  - Agarwal, N.
+AU  - Gupta, S.
+AU  - Klempner, S. J.
+AU  - Andrews, M. C.
+AU  - Mahipal, A.
+AU  - Subbiah, V.
+AU  - Eskander, R. N.
+AU  - Carbone, D. P.
+AU  - Riess, J. W.
+AU  - Sammons, S.
+AU  - Snider, J.
+AU  - Bouzit, L.
+AU  - Cho-Phan, C.
+AU  - Price, M.
+AU  - Li, G.
+AU  - Quintanilha, J. C. F.
+AU  - Huang, R. S. P.
+AU  - Ross, J. S.
+AU  - Fabrizio, D.
+AU  - Oxnard, G. R.
+AU  - Graf, R. P.
+TI  - Tumor mutational burden and survival on immune checkpoint inhibition in >8000 patients across 24 cancer types.
+JO  - Journal for immunotherapy of cancer
+PY  - 2025
+VL  - 13
+IS  - 2
+SP  - e010311
+DO  - 10.1136/jitc-2024-010311
+AN  - 39915003
+N1  - Ref. 47
+ER  - 
+
+TY  - JOUR
+ID  - E-013
+AU  - Ferreiro-Pantín, M.
+AU  - Anido-Herranz, U.
+AU  - Betancor, Y. Z.
+AU  - Cebey-López, V.
+AU  - León-Mateos, L.
+AU  - García-González, J.
+AU  - García-Acuña, S. M.
+AU  - Fernández-Díaz, N.
+AU  - Tubio, J. M. C.
+AU  - López-López, R.
+AU  - Ruiz-Bañobre, J.
+TI  - Clinical, molecular, and immune correlates of the Immunotherapy Response Score in patients with advanced urothelial carcinoma under atezolizumab monotherapy: analysis of the phase II IMvigor210 trial.
+JO  - ESMO open
+PY  - 2023
+VL  - 8
+IS  - 4
+SP  - 101611
+DO  - 10.1016/j.esmoop.2023.101611
+AN  - 37516059
+N1  - Ref. 48
+ER  - 
+
+TY  - JOUR
+ID  - E-012
+AU  - Powles, T.
+AU  - Kockx, M.
+AU  - Rodriguez-Vida, A.
+AU  - Duran, I.
+AU  - Crabb, S. J.
+AU  - Van Der Heijden, M. S.
+AU  - Szabados, B.
+AU  - Pous, A. F.
+AU  - Gravis, G.
+AU  - Herranz, U. A.
+AU  - Protheroe, A.
+AU  - Ravaud, A.
+AU  - Maillet, D.
+AU  - Mendez, M. J.
+AU  - Suarez, C.
+AU  - Linch, M.
+AU  - Prendergast, A.
+AU  - van Dam, P. J.
+AU  - Stanoeva, D.
+AU  - Daelemans, S.
+AU  - Mariathasan, S.
+AU  - Tea, J. S.
+AU  - Mousa, K.
+AU  - Banchereau, R.
+AU  - Castellano, D.
+TI  - Clinical efficacy and biomarker analysis of neoadjuvant atezolizumab in operable urothelial carcinoma in the ABACUS trial.
+JO  - Nature medicine
+PY  - 2019
+VL  - 25
+IS  - 11
+SP  - 1706-1714
+DO  - 10.1038/s41591-019-0628-7
+AN  - 31686036
+N1  - Ref. 49
+ER  - 
+
+TY  - JOUR
+ID  - E-003
+AU  - Bellmunt, J.
+AU  - de Wit, R.
+AU  - Fradet, Y.
+AU  - Climent, M. A.
+AU  - Petrylak, D. P.
+AU  - Lee, J. L.
+AU  - Fong, L.
+AU  - Necchi, A.
+AU  - Sternberg, C. N.
+AU  - O'Donnell, P. H.
+AU  - Powles, T.
+AU  - Plimack, E. R.
+AU  - Bajorin, D. F.
+AU  - Balar, A. V.
+AU  - Castellano, D.
+AU  - Choueiri, T. K.
+AU  - Culine, S.
+AU  - Gerritsen, W.
+AU  - Gurney, H.
+AU  - Quinn, D. I.
+AU  - Vuky, J.
+AU  - Vogelzang, N. J.
+AU  - Cristescu, R.
+AU  - Lunceford, J.
+AU  - Saadatpour, A.
+AU  - Loboda, A.
+AU  - Ma, J.
+AU  - Rajasagi, M.
+AU  - Godwin, J. L.
+AU  - Homet Moreno, B.
+AU  - Grivas, P.
+TI  - Putative Biomarkers of Clinical Benefit With Pembrolizumab in Advanced Urothelial Cancer: Results from the KEYNOTE-045 and KEYNOTE-052 Landmark Trials.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2022
+VL  - 28
+IS  - 10
+SP  - 2050-2060
+DO  - 10.1158/1078-0432.ccr-21-3089
+AN  - 35247908
+N1  - Ref. 50
+ER  - 
+
+TY  - JOUR
+ID  - E-006
+AU  - Beckabir, W.
+AU  - Zhou, M.
+AU  - Lee, J. S.
+AU  - Vensko, S. P.
+AU  - Woodcock, M. G.
+AU  - Wang, H. H.
+AU  - Wobker, S. E.
+AU  - Atassi, G.
+AU  - Wilkinson, A. D.
+AU  - Fowler, K.
+AU  - Flick, L. M.
+AU  - Damrauer, J. S.
+AU  - Harrison, M. R.
+AU  - McKinnon, K. P.
+AU  - Rose, T. L.
+AU  - Milowsky, M. I.
+AU  - Serody, J. S.
+AU  - Kim, W. Y.
+AU  - Vincent, B. G.
+TI  - Immune features are associated with response to neoadjuvant chemo-immunotherapy for muscle-invasive bladder cancer.
+JO  - Nature communications
+PY  - 2024
+VL  - 15
+IS  - 1
+SP  - 4448
+DO  - 10.1038/s41467-024-48480-1
+AN  - 38789460
+N1  - Ref. 51
+ER  - 
+
+TY  - JOUR
+ID  - E-005
+AU  - El Ahmar, N.
+AU  - Paul, M. A.
+AU  - Simsek, B.
+AU  - Matar, S.
+AU  - Jegede, O. A.
+AU  - Laimon, Y. N.
+AU  - Savla, V.
+AU  - Mohanna, R.
+AU  - de Oliveira, G. R.
+AU  - Bagheri Sheshdeh, A.
+AU  - Denize, T.
+AU  - West, D. J.
+AU  - Seager, M. D.
+AU  - Sun, M.
+AU  - Choueiri, T. K.
+AU  - Xie, W.
+AU  - Freeman, G. J.
+AU  - Sharpe, A. H.
+AU  - Braun, D. A.
+AU  - Haas, N. B.
+AU  - Hammers, H.
+AU  - Bilen, M. A.
+AU  - Stein, M.
+AU  - Sosman, J. A.
+AU  - Wu, C. J.
+AU  - McDermott, D. F.
+AU  - Atkins, M. B.
+AU  - Signoretti, S.
+TI  - Dissecting the Tumor Microenvironment to Identify Biomarkers of Outcome to Anti-PD-1 Therapy in Clear-Cell Renal Cell Carcinoma: Analyses of the HCRN GU16-260 Trial.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2026
+VL  - 32
+IS  - 16
+SP  - 3608-3619
+DO  - 10.1158/1078-0432.ccr-26-0216
+AN  - 42149133
+N1  - Ref. 52
+ER  - 
+
+TY  - JOUR
+ID  - E-010
+AU  - Motzer, R. J.
+AU  - Powles, T.
+AU  - Atkins, M. B.
+AU  - Escudier, B.
+AU  - McDermott, D. F.
+AU  - Alekseev, B. Y.
+AU  - Lee, J. L.
+AU  - Suarez, C.
+AU  - Stroyakovskiy, D.
+AU  - De Giorgi, U.
+AU  - Donskov, F.
+AU  - Mellado, B.
+AU  - Banchereau, R.
+AU  - Hamidi, H.
+AU  - Khan, O.
+AU  - Craine, V.
+AU  - Huseni, M.
+AU  - Flinn, N.
+AU  - Dubey, S.
+AU  - Rini, B. I.
+TI  - Final Overall Survival and Molecular Analysis in IMmotion151, a Phase 3 Trial Comparing Atezolizumab Plus Bevacizumab vs Sunitinib in Patients With Previously Untreated Metastatic Renal Cell Carcinoma.
+JO  - JAMA oncology
+PY  - 2022
+VL  - 8
+IS  - 2
+SP  - 275-280
+DO  - 10.1001/jamaoncol.2021.5981
+AN  - 34940781
+N1  - Ref. 53
+ER  - 
+
+TY  - JOUR
+ID  - E-029
+AU  - Motzer, R. J.
+AU  - Banchereau, R.
+AU  - Hamidi, H.
+AU  - Powles, T.
+AU  - McDermott, D.
+AU  - Atkins, M. B.
+AU  - Escudier, B.
+AU  - Liu, L. F.
+AU  - Leng, N.
+AU  - Abbas, A. R.
+AU  - Fan, J.
+AU  - Koeppen, H.
+AU  - Lin, J.
+AU  - Carroll, S.
+AU  - Hashimoto, K.
+AU  - Mariathasan, S.
+AU  - Green, M.
+AU  - Tayama, D.
+AU  - Hegde, P. S.
+AU  - Schiff, C.
+AU  - Huseni, M. A.
+AU  - Rini, B.
+TI  - Molecular Subsets in Renal Cancer Determine Outcome to Checkpoint and Angiogenesis Blockade.
+JO  - Cancer cell
+PY  - 2020
+VL  - 38
+IS  - 6
+SP  - 803-817.e4
+DO  - 10.1016/j.ccell.2020.10.011
+AN  - 33157048
+N1  - Ref. 54
+ER  - 
+
+TY  - JOUR
+ID  - E-016
+AU  - Ficial, M.
+AU  - Jegede, O. A.
+AU  - Sant'Angelo, M.
+AU  - Hou, Y.
+AU  - Flaifel, A.
+AU  - Pignon, J. C.
+AU  - Braun, D. A.
+AU  - Wind-Rotolo, M.
+AU  - Sticco-Ivins, M. A.
+AU  - Catalano, P. J.
+AU  - Freeman, G. J.
+AU  - Sharpe, A. H.
+AU  - Hodi, F. S.
+AU  - Motzer, R. J.
+AU  - Wu, C. J.
+AU  - Atkins, M. B.
+AU  - McDermott, D. F.
+AU  - Shukla, S. A.
+AU  - Choueiri, T. K.
+AU  - Signoretti, S.
+TI  - Expression of T-Cell Exhaustion Molecules and Human Endogenous Retroviruses as Predictive Biomarkers for Response to Nivolumab in Metastatic Clear Cell Renal Cell Carcinoma.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2021
+VL  - 27
+IS  - 5
+SP  - 1371-1380
+DO  - 10.1158/1078-0432.ccr-20-3084
+AN  - 33219016
+N1  - Ref. 55
+ER  - 
+
+TY  - JOUR
+ID  - E-135
+AU  - Denize, T.
+AU  - Jegede, O. A.
+AU  - Matar, S.
+AU  - El Ahmar, N.
+AU  - West, D. J.
+AU  - Walton, E.
+AU  - Bagheri, A. S.
+AU  - Savla, V.
+AU  - Nabil Laimon, Y.
+AU  - Gupta, S.
+AU  - Vemula, S. V.
+AU  - Braun, D. A.
+AU  - Burke, K. P.
+AU  - Catalano, P. J.
+AU  - Freeman, G. J.
+AU  - Motzer, R. J.
+AU  - Atkins, M. B.
+AU  - McDermott, D. F.
+AU  - Sharpe, A. H.
+AU  - Choueiri, T. K.
+AU  - Signoretti, S.
+TI  - PD-1 Expression on Intratumoral Regulatory T Cells Is Associated with Lack of Benefit from Anti-PD-1 Therapy in Metastatic Clear-Cell Renal Cell Carcinoma Patients.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2024
+VL  - 30
+IS  - 4
+SP  - 803-813
+DO  - 10.1158/1078-0432.CCR-23-2274
+AN  - 38060202
+N1  - Ref. 56
+ER  - 
+
+TY  - JOUR
+ID  - E-025
+AU  - Zhang, Y.
+AU  - Zhu, Y.
+AU  - Liu, Z.
+AU  - Li, H.
+AU  - Zhong, B.
+AU  - Cui, X.
+AU  - Kong, Y.
+AU  - Lu, H.
+TI  - Deep spatial proteomics reveals a suppressive immune niche linked to immune evasion in renal cell carcinoma.
+JO  - Cancer drug resistance (Alhambra, Calif.)
+PY  - 2026
+VL  - 9
+SP  - 19
+DO  - 10.20517/cdr.2026.27
+AN  - 42267194
+N1  - Ref. 57
+ER  - 
+
+TY  - JOUR
+ID  - E-011
+AU  - Grande, E.
+AU  - Sibai, M.
+AU  - Grases, D.
+AU  - Andrada, E.
+AU  - Reig, O.
+AU  - Escobosa, M.
+AU  - Azueta, A.
+AU  - Castellano, D.
+AU  - Puente, J.
+AU  - Martínez de Villarreal, J.
+AU  - Font, A.
+AU  - Alonso-Gordoa, T.
+AU  - Benítez, R.
+AU  - Moreno-Oya, A.
+AU  - Álvarez-Maestro, M.
+AU  - Burgos, J.
+AU  - Climent, M. A.
+AU  - Domínguez, M.
+AU  - Galván, P.
+AU  - Galante, I.
+AU  - García, J. F.
+AU  - Perez, E.
+AU  - García Del Muro, X.
+AU  - Guerrero-Ramos, F.
+AU  - Marqués, M.
+AU  - Maroto, P.
+AU  - Paramio, J. M.
+AU  - Pinto, A.
+AU  - Prat, A.
+AU  - Malats, N.
+AU  - Durán, I.
+AU  - Porta-Pardo, E.
+AU  - Real, F. X.
+TI  - Spatial architecture contributes to failure of bulk biomarker-guided neoadjuvant immunotherapy selection in bladder cancer: The DUTRENEO study.
+JO  - Cell reports. Medicine
+PY  - 2026
+VL  - 7
+IS  - 7
+SP  - 102878
+DO  - 10.1016/j.xcrm.2026.102878
+AN  - 42335902
+N1  - Ref. 58
+ER  - 
+
+TY  - JOUR
+ID  - E-037
+AU  - Boll, L. M.
+AU  - Vázquez Montes de Oca, S.
+AU  - Camarena, M. E.
+AU  - Castelo, R.
+AU  - Bellmunt, J.
+AU  - Perera-Bel, J.
+AU  - Albà, M. M.
+TI  - Predicting immunotherapy response of advanced bladder cancer through a meta-analysis of six independent cohorts.
+JO  - Nature communications
+PY  - 2025
+VL  - 16
+IS  - 1
+SP  - 1213
+DO  - 10.1038/s41467-025-56462-0
+AN  - 39979258
+N1  - Ref. 59
+ER  - 
+
+TY  - JOUR
+ID  - E-028
+AU  - Abida, W.
+AU  - Cheng, M. L.
+AU  - Armenia, J.
+AU  - Middha, S.
+AU  - Autio, K. A.
+AU  - Vargas, H. A.
+AU  - Rathkopf, D.
+AU  - Morris, M. J.
+AU  - Danila, D. C.
+AU  - Slovin, S. F.
+AU  - Carbone, E.
+AU  - Barnett, E. S.
+AU  - Hullings, M.
+AU  - Hechtman, J. F.
+AU  - Zehir, A.
+AU  - Shia, J.
+AU  - Jonsson, P.
+AU  - Stadler, Z. K.
+AU  - Srinivasan, P.
+AU  - Laudone, V. P.
+AU  - Reuter, V.
+AU  - Wolchok, J. D.
+AU  - Socci, N. D.
+AU  - Taylor, B. S.
+AU  - Berger, M. F.
+AU  - Kantoff, P. W.
+AU  - Sawyers, C. L.
+AU  - Schultz, N.
+AU  - Solit, D. B.
+AU  - Gopalan, A.
+AU  - Scher, H. I.
+TI  - Analysis of the Prevalence of Microsatellite Instability in Prostate Cancer and Response to Immune Checkpoint Blockade.
+JO  - JAMA oncology
+PY  - 2019
+VL  - 5
+IS  - 4
+SP  - 471-478
+DO  - 10.1001/jamaoncol.2018.5801
+AN  - 30589920
+N1  - Ref. 60
+ER  - 
+
+TY  - JOUR
+ID  - E-031
+AU  - Lenis, A. T.
+AU  - Ravichandran, V.
+AU  - Brown, S.
+AU  - Alam, S. M.
+AU  - Katims, A.
+AU  - Truong, H.
+AU  - Reisz, P. A.
+AU  - Vasselman, S.
+AU  - Nweji, B.
+AU  - Autio, K. A.
+AU  - Morris, M. J.
+AU  - Slovin, S. F.
+AU  - Rathkopf, D.
+AU  - Danila, D.
+AU  - Woo, S.
+AU  - Vargas, H. A.
+AU  - Laudone, V. P.
+AU  - Ehdaie, B.
+AU  - Reuter, V.
+AU  - Arcila, M.
+AU  - Berger, M. F.
+AU  - Viale, A.
+AU  - Scher, H. I.
+AU  - Schultz, N.
+AU  - Gopalan, A.
+AU  - Donoghue, M. T. A.
+AU  - Ostrovnaya, I.
+AU  - Stopsack, K. H.
+AU  - Solit, D. B.
+AU  - Abida, W.
+TI  - Microsatellite Instability, Tumor Mutational Burden, and Response to Immune Checkpoint Blockade in Patients with Prostate Cancer.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2024
+VL  - 30
+IS  - 17
+SP  - 3894-3903
+DO  - 10.1158/1078-0432.ccr-23-3403
+AN  - 38949888
+N1  - Ref. 61
+ER  - 
+
+TY  - JOUR
+ID  - E-038
+AU  - van Wilpe, S.
+AU  - Taha, T.
+AU  - Rothmann, E. C.
+AU  - Altshuler, E.
+AU  - Park, J.
+AU  - Ledet, E. M.
+AU  - Rothermundt, C.
+AU  - Bergman, A. M.
+AU  - Willemsen, A. E. C. A. B.
+AU  - Tsantoulis, P.
+AU  - Oldenburg, J.
+AU  - Bernard-Tessier, A.
+AU  - Fizazi, K.
+AU  - Robbrecht, D. G. J.
+AU  - Bruijnen, C. P.
+AU  - van der Hulle, T.
+AU  - Antonarakis, E. S.
+AU  - Omlin, A.
+AU  - Grönberg, H.
+AU  - Armstrong, A. J.
+AU  - Sartor, O.
+AU  - Sena, L. A.
+AU  - Beltran, H.
+AU  - de Bono, J. S.
+AU  - Mehra, N.
+TI  - Efficacy of Anti-PD-(L)1 Immunotherapy in Patients with DNA Mismatch Repair-deficient Metastatic Castration-resistant Prostate Cancer.
+JO  - European urology oncology
+PY  - 2025
+VL  - 8
+IS  - 4
+SP  - 1020-1029
+DO  - 10.1016/j.euo.2025.04.016
+AN  - 40651931
+N1  - Ref. 62
+ER  - 
+
+TY  - JOUR
+ID  - E-035
+AU  - Nguyen, C. B.
+AU  - Reimers, M. A.
+AU  - Perera, C.
+AU  - Abida, W.
+AU  - Chou, J.
+AU  - Feng, F. Y.
+AU  - Antonarakis, E. S.
+AU  - McKay, R. R.
+AU  - Pachynski, R. K.
+AU  - Zhang, J.
+AU  - Reichert, Z. R.
+AU  - Palmbos, P. L.
+AU  - Caram, M. E. V.
+AU  - Vaishampayan, U. N.
+AU  - Heath, E. I.
+AU  - Hopkins, A. C.
+AU  - Cieslik, M. P.
+AU  - Wu, Y. M.
+AU  - Robinson, D. R.
+AU  - Baladandayuthapani, V.
+AU  - Chinnaiyan, A. M.
+AU  - Alva, A. S.
+TI  - Evaluating Immune Checkpoint Blockade in Metastatic Castration-Resistant Prostate Cancers with Deleterious CDK12 Alterations in the Phase 2 IMPACT Trial.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2024
+VL  - 30
+IS  - 15
+SP  - 3200-3210
+DO  - 10.1158/1078-0432.ccr-24-0400
+AN  - 38787530
+N1  - Ref. 63
+ER  - 
+
+TY  - JOUR
+ID  - E-113
+AU  - Rini, B. I.
+AU  - Plimack, E. R.
+AU  - Stus, V.
+AU  - Gafanov, R.
+AU  - Waddell, T.
+AU  - Nosov, D.
+AU  - Pouliot, F.
+AU  - Alekseev, B.
+AU  - Soulières, D.
+AU  - Melichar, B.
+AU  - Vynnychenko, I.
+AU  - de Azevedo, S. J.
+AU  - Borchiellini, D.
+AU  - McDermott, R. S.
+AU  - Bedke, J.
+AU  - Tamada, S.
+AU  - Wu, S.
+AU  - Markensohn, J.
+AU  - Zhang, Y.
+AU  - Loboda, A.
+AU  - Vajdi, A.
+AU  - Perini, R. F.
+AU  - Burgents, J.
+AU  - Powles, T.
+TI  - Pembrolizumab plus axitinib versus sunitinib for advanced clear cell renal cell carcinoma: 5-year survival and biomarker analyses of the phase 3 KEYNOTE-426 trial.
+JO  - Nature medicine
+PY  - 2025
+VL  - 31
+IS  - 10
+SP  - 3475-3484
+DO  - 10.1038/s41591-025-03867-5
+AN  - 40750932
+N1  - Ref. 64
+ER  - 
+
+TY  - JOUR
+ID  - E-106
+AU  - Brown, L. C.
+AU  - Zhu, J.
+AU  - Desai, K.
+AU  - Kinsey, E.
+AU  - Kao, C.
+AU  - Lee, Y. H.
+AU  - Pabla, S.
+AU  - Labriola, M. K.
+AU  - Tran, J.
+AU  - Dragnev, K. H.
+AU  - Tafe, L. J.
+AU  - Dayyani, F.
+AU  - Gupta, R. T.
+AU  - McCall, S.
+AU  - George, D. J.
+AU  - Glenn, S. T.
+AU  - Nesline, M. K.
+AU  - George, S.
+AU  - Zibelman, M.
+AU  - Morrison, C.
+AU  - Ornstein, M. C.
+AU  - Zhang, T.
+TI  - Evaluation of tumor microenvironment and biomarkers of immune checkpoint inhibitor response in metastatic renal cell carcinoma.
+JO  - Journal for immunotherapy of cancer
+PY  - 2022
+VL  - 10
+IS  - 10
+SP  - e005249
+DO  - 10.1136/jitc-2022-005249
+AN  - 36252996
+N1  - Ref. 65
+ER  - 
+
+TY  - JOUR
+ID  - E-108
+AU  - Savion-Gaiger, N.
+AU  - Perales, O.
+AU  - Su, D. G.
+AU  - Bar-Ziv, D.
+AU  - Challa, P.
+AU  - Djureinovic, D.
+AU  - Yi, I.
+AU  - Adeniran, A.
+AU  - Kluger, H.
+AU  - Schoenfeld, D.
+TI  - Compartment-specific immune and tumor markers associated with clinical outcomes in patients with and without sarcomatoid/rhabdoid renal cell carcinoma treated with ipilimumab and nivolumab.
+JO  - ESMO open
+PY  - 2026
+VL  - 11
+IS  - 5
+SP  - 106908
+DO  - 10.1016/j.esmoop.2026.106908
+AN  - 42013628
+N1  - Ref. 66
+ER  - 
+
+TY  - JOUR
+ID  - E-120
+AU  - Lee, C. H.
+AU  - DiNatale, R. G.
+AU  - Chowell, D.
+AU  - Krishna, C.
+AU  - Makarov, V.
+AU  - Valero, C.
+AU  - Vuong, L.
+AU  - Lee, M.
+AU  - Weiss, K.
+AU  - Hoen, D.
+AU  - Morris, L.
+AU  - Reznik, E.
+AU  - Murray, S.
+AU  - Kotecha, R.
+AU  - Voss, M. H.
+AU  - Carlo, M. I.
+AU  - Feldman, D.
+AU  - Sachdev, P.
+AU  - Adachi, Y.
+AU  - Minoshima, Y.
+AU  - Matsui, J.
+AU  - Funahashi, Y.
+AU  - Nomoto, K.
+AU  - Hakimi, A. A.
+AU  - Motzer, R. J.
+AU  - Chan, T. A.
+TI  - High Response Rate and Durability Driven by HLA Genetic Diversity in Patients with Kidney Cancer Treated with Lenvatinib and Pembrolizumab.
+JO  - Molecular cancer research : MCR
+PY  - 2021
+VL  - 19
+IS  - 9
+SP  - 1510-1521
+DO  - 10.1158/1541-7786.mcr-21-0053
+AN  - 34039647
+N1  - Ref. 67
+ER  - 
+
+TY  - JOUR
+ID  - E-125
+AU  - Catalano, F.
+AU  - Brunelli, M.
+AU  - Signori, A.
+AU  - Rescigno, P.
+AU  - Buti, S.
+AU  - Galli, L.
+AU  - Spada, M.
+AU  - Masini, C.
+AU  - Galuppini, F.
+AU  - Vellone, V. G.
+AU  - Gaggero, G.
+AU  - Maruzzo, M.
+AU  - Merler, S.
+AU  - Vignani, F.
+AU  - Cavo, A.
+AU  - Bimbatti, D.
+AU  - Milella, M.
+AU  - Dei Tos, A. P.
+AU  - Sbaraglia, M.
+AU  - Murianni, V.
+AU  - Damassi, A.
+AU  - Cremante, M.
+AU  - Maffezzoli, M.
+AU  - Llaja Obispo, M. A.
+AU  - Banna, G. L.
+AU  - Fornarini, G.
+AU  - Rebuzzi, S. E.
+TI  - Analyses of tumor microenvironment in patients with advanced renal cell carcinoma receiving immunotherapy (Meet-URO 18 study).
+JO  - Future oncology (London, England)
+PY  - 2024
+VL  - 20
+IS  - 21
+SP  - 1495-1503
+DO  - 10.2217/fon-2023-1068
+AN  - 38682738
+N1  - Ref. 68
+ER  - 
+
+TY  - JOUR
+ID  - E-128
+AU  - Boi, S. K.
+AU  - Orlandella, R. M.
+AU  - Gibson, J. T.
+AU  - Turbitt, W. J.
+AU  - Wald, G.
+AU  - Thomas, L.
+AU  - Buchta Rosean, C.
+AU  - Norris, K. E.
+AU  - Bing, M.
+AU  - Bertrand, L.
+AU  - Gross, B. P.
+AU  - Makkouk, A.
+AU  - Starenki, D.
+AU  - Farag, K. I.
+AU  - Sorge, R. E.
+AU  - Brown, J. A.
+AU  - Gordetsky, J.
+AU  - Yasin, H.
+AU  - Garje, R.
+AU  - Nandagopal, L.
+AU  - Weiner, G. J.
+AU  - Lubaroff, D. M.
+AU  - Arend, R. C.
+AU  - Li, P.
+AU  - Zakharia, Y.
+AU  - Yang, E.
+AU  - Salem, A. K.
+AU  - Nepple, K.
+AU  - Marquez-Lago, T. T.
+AU  - Norian, L. A.
+TI  - Obesity diminishes response to PD-1-based immunotherapies in renal cancer.
+JO  - Journal for immunotherapy of cancer
+PY  - 2020
+VL  - 8
+IS  - 2
+SP  - e000725
+DO  - 10.1136/jitc-2020-000725
+AN  - 33427691
+N1  - Ref. 69
+ER  - 
+
+TY  - JOUR
+ID  - E-130
+AU  - Jurczok, N.
+AU  - Dernbach, G.
+AU  - Ebner, B.
+AU  - Plage, H.
+AU  - Dragomir, M. P.
+AU  - Keyl, P.
+AU  - Ribbat-Idel, J.
+AU  - Ramberger, E.
+AU  - Roßner, F.
+AU  - Quaas, A.
+AU  - Sauter, G.
+AU  - Schlomm, T.
+AU  - Klauschen, F.
+AU  - Stief, C.
+AU  - Horst, D.
+AU  - Schulz, G. B.
+AU  - Eich, M. L.
+AU  - Schallenberg, S.
+TI  - Multiregional Immune Profiling Reveals Prognostic Patterns in Bladder Cancer.
+JO  - European urology oncology
+PY  - 2026
+VL  - 9
+IS  - 5
+SP  - 1066-1079
+DO  - 10.1016/j.euo.2025.12.006
+AN  - 41475987
+N1  - Ref. 70
+ER  - 
+
+TY  - JOUR
+ID  - E-114
+AU  - Tateo, V.
+AU  - Basile, G.
+AU  - Giannatempo, P.
+AU  - de Jong, J. J.
+AU  - Proudfoot, J. A.
+AU  - Maiorano, B. A.
+AU  - Cigliola, A.
+AU  - Mercinelli, C.
+AU  - Davicioni, E.
+AU  - Moschini, M.
+AU  - Tremolada, G.
+AU  - Rota, S.
+AU  - Brembilla, G.
+AU  - Colecchia, M.
+AU  - De Cobelli, F.
+AU  - Montorsi, F.
+AU  - Necchi, A.
+TI  - Updated 5-year Survival Results from PURE-01, a Phase 2 Study of Neoadjuvant Pembrolizumab Followed by Radical Cystectomy in Patients with Muscle-invasive Bladder Cancer.
+JO  - European urology
+PY  - 2026
+VL  - 90
+IS  - 1
+SP  - 7-12
+DO  - 10.1016/j.eururo.2026.01.015
+AN  - 41633898
+N1  - Ref. 71
+ER  - 
+
+TY  - JOUR
+ID  - E-119
+AU  - Necchi, A.
+AU  - Raggi, D.
+AU  - Gallina, A.
+AU  - Madison, R.
+AU  - Colecchia, M.
+AU  - Lucianò, R.
+AU  - Montironi, R.
+AU  - Giannatempo, P.
+AU  - Farè, E.
+AU  - Pederzoli, F.
+AU  - Bandini, M.
+AU  - Bianchi, M.
+AU  - Colombo, R.
+AU  - Gandaglia, G.
+AU  - Fossati, N.
+AU  - Marandino, L.
+AU  - Capitanio, U.
+AU  - Dehò, F.
+AU  - Ali, S. M.
+AU  - Chung, J. H.
+AU  - Ross, J. S.
+AU  - Salonia, A.
+AU  - Briganti, A.
+AU  - Montorsi, F.
+TI  - Updated Results of PURE-01 with Preliminary Activity of Neoadjuvant Pembrolizumab in Patients with Muscle-invasive Bladder Carcinoma with Variant Histologies.
+JO  - European urology
+PY  - 2020
+VL  - 77
+IS  - 4
+SP  - 439-446
+DO  - 10.1016/j.eururo.2019.10.026
+AN  - 31708296
+N1  - Ref. 72
+ER  - 
+
+TY  - JOUR
+ID  - E-118
+AU  - Higgs, B. W.
+AU  - Morehouse, C. A.
+AU  - Streicher, K.
+AU  - Brohawn, P. Z.
+AU  - Pilataxi, F.
+AU  - Gupta, A.
+AU  - Ranade, K.
+TI  - Interferon Gamma Messenger RNA Signature in Tumor Biopsies Predicts Outcomes in Patients with Non-Small Cell Lung Carcinoma or Urothelial Cancer Treated with Durvalumab.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2018
+VL  - 24
+IS  - 16
+SP  - 3857-3866
+DO  - 10.1158/1078-0432.ccr-17-3451
+AN  - 29716923
+N1  - Ref. 73
+ER  - 
+
+TY  - JOUR
+ID  - E-115
+AU  - Teo, M. Y.
+AU  - Seier, K.
+AU  - Ostrovnaya, I.
+AU  - Regazzi, A. M.
+AU  - Kania, B. E.
+AU  - Moran, M. M.
+AU  - Cipolla, C. K.
+AU  - Bluth, M. J.
+AU  - Chaim, J.
+AU  - Al-Ahmadie, H.
+AU  - Snyder, A.
+AU  - Carlo, M. I.
+AU  - Solit, D. B.
+AU  - Berger, M. F.
+AU  - Funt, S.
+AU  - Wolchok, J. D.
+AU  - Iyer, G.
+AU  - Bajorin, D. F.
+AU  - Callahan, M. K.
+AU  - Rosenberg, J. E.
+TI  - Alterations in DNA Damage Response and Repair Genes as Potential Marker of Clinical Benefit From PD-1/PD-L1 Blockade in Advanced Urothelial Cancers.
+JO  - Journal of clinical oncology : official journal of the American Society of Clinical Oncology
+PY  - 2018
+VL  - 36
+IS  - 17
+SP  - 1685-1694
+DO  - 10.1200/jco.2017.75.7740
+AN  - 29489427
+N1  - Ref. 74
+ER  - 
+
+TY  - JOUR
+ID  - E-116
+AU  - Yoshida, T.
+AU  - Ohe, C.
+AU  - Ito, K.
+AU  - Takada, H.
+AU  - Saito, R.
+AU  - Kita, Y.
+AU  - Sano, T.
+AU  - Tsuta, K.
+AU  - Kinoshita, H.
+AU  - Kitamura, H.
+AU  - Nishiyama, H.
+AU  - Kobayashi, T.
+AU  - Japan Urological Oncology Group
+TI  - Clinical and molecular correlates of response to immune checkpoint blockade in urothelial carcinoma with liver metastasis.
+JO  - Cancer immunology, immunotherapy : CII
+PY  - 2022
+VL  - 71
+IS  - 11
+SP  - 2815-2828
+DO  - 10.1007/s00262-022-03204-6
+AN  - 35445305
+N1  - Ref. 75
+ER  - 
+
+TY  - JOUR
+ID  - E-134
+AU  - Stecca, C.
+AU  - Abdeljalil, O.
+AU  - Sridhar, S. S.
+TI  - Prognostic Impact of Bone Metastasis in Patients With Metastatic Urothelial Carcinoma Treated With Durvalumab With or Without Tremelimumab in the DANUBE Study.
+JO  - Clinical genitourinary cancer
+PY  - 2024
+VL  - 22
+IS  - 6
+SP  - 102215
+DO  - 10.1016/j.clgc.2024.102215
+AN  - 39353213
+N1  - Ref. 76
+ER  - 
+
+TY  - JOUR
+ID  - E-117
+AU  - van Dijk, N.
+AU  - Gil-Jimenez, A.
+AU  - Silina, K.
+AU  - van Montfoort, M. L.
+AU  - Einerhand, S.
+AU  - Jonkman, L.
+AU  - Voskuilen, C. S.
+AU  - Peters, D.
+AU  - Sanders, J.
+AU  - Lubeck, Y.
+AU  - Broeks, A.
+AU  - Hooijberg, E.
+AU  - Vis, D. J.
+AU  - van den Broek, M.
+AU  - Wessels, L. F. A.
+AU  - van Rhijn, B. W. G.
+AU  - van der Heijden, M. S.
+TI  - The Tumor Immune Landscape and Architecture of Tertiary Lymphoid Structures in Urothelial Cancer.
+JO  - Frontiers in immunology
+PY  - 2021
+VL  - 12
+SP  - 793964
+DO  - 10.3389/fimmu.2021.793964
+AN  - 34987518
+N1  - Ref. 77
+ER  - 
+
+TY  - JOUR
+ID  - E-123
+AU  - Rodríguez-Moreno, J. F.
+AU  - de Velasco, G.
+AU  - Álvarez-Fernández, C.
+AU  - Collado, R.
+AU  - Fernández, R.
+AU  - Vázquez, S.
+AU  - Virizuela, J. A.
+AU  - Gajate, P.
+AU  - Font, A.
+AU  - Lainez, N.
+AU  - Sevillano-Fernández, E.
+AU  - Graña-Castro, O.
+AU  - Beltrán, L.
+AU  - Madurga, R.
+AU  - Rodríguez-Antona, C.
+AU  - Berraondo, P.
+AU  - Ruiz-Llorente, S.
+AU  - García-Donas, J.
+TI  - Treatment Efficacy and Molecular Dynamics of Neoadjuvant Durvalumab and Olaparib in Resectable Urothelial Bladder Cancer: The NEODURVARIB Trial.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2025
+VL  - 31
+IS  - 9
+SP  - 1644-1656
+DO  - 10.1158/1078-0432.ccr-24-2890
+AN  - 40298406
+N1  - Ref. 78
+ER  - 
+
+TY  - JOUR
+ID  - E-129
+AU  - Jain, R. K.
+AU  - Skelton Iv, W. P.
+AU  - Pond, G. R.
+AU  - Naqvi, M.
+AU  - Kim, Y.
+AU  - Curran, C.
+AU  - Freeman, D.
+AU  - Nuzzo, P. V.
+AU  - Alaiwi, S. A.
+AU  - Nassar, A. H.
+AU  - Jain, R. K.
+AU  - Sonpavde, G.
+TI  - Angiotensin Blockade Modulates the Activity of PD1/L1 Inhibitors in Metastatic Urothelial Carcinoma.
+JO  - Clinical genitourinary cancer
+PY  - 2021
+VL  - 19
+IS  - 6
+SP  - 540-546
+DO  - 10.1016/j.clgc.2021.04.002
+AN  - 34011489
+N1  - Ref. 79
+ER  - 
+
+TY  - JOUR
+ID  - E-112
+AU  - Powles, T.
+AU  - Assaf, Z. J.
+AU  - Davarpanah, N.
+AU  - Banchereau, R.
+AU  - Szabados, B. E.
+AU  - Yuen, K. C.
+AU  - Grivas, P.
+AU  - Hussain, M.
+AU  - Oudard, S.
+AU  - Gschwend, J. E.
+AU  - Albers, P.
+AU  - Castellano, D.
+AU  - Nishiyama, H.
+AU  - Daneshmand, S.
+AU  - Sharma, S.
+AU  - Zimmermann, B. G.
+AU  - Sethi, H.
+AU  - Aleshin, A.
+AU  - Perdicchio, M.
+AU  - Zhang, J.
+AU  - Shames, D. S.
+AU  - Degaonkar, V.
+AU  - Shen, X.
+AU  - Carter, C.
+AU  - Bais, C.
+AU  - Bellmunt, J.
+AU  - Mariathasan, S.
+TI  - ctDNA guiding adjuvant immunotherapy in urothelial carcinoma.
+JO  - Nature
+PY  - 2021
+VL  - 595
+IS  - 7867
+SP  - 432-437
+DO  - 10.1038/s41586-021-03642-9
+AN  - 34135506
+N1  - Ref. 80
+ER  - 
+
+TY  - JOUR
+ID  - E-111
+AU  - Powles, T.
+AU  - Kann, A. G.
+AU  - Castellano, D.
+AU  - Gross-Goupil, M.
+AU  - Nishiyama, H.
+AU  - Bracarda, S.
+AU  - Bjerggaard Jensen, J.
+AU  - Makaroff, L.
+AU  - Jiang, S.
+AU  - Ku, J. H.
+AU  - Park, S. H.
+AU  - Reig Torras, O.
+AU  - Ye, D.
+AU  - Maruzzo, M.
+AU  - Necchi, A.
+AU  - Morales-Barrera, R.
+AU  - Giunta, E. F.
+AU  - Lee, J. L.
+AU  - Tortora, G.
+AU  - Ürün, Y.
+AU  - Dolowy, L.
+AU  - Erdem, D.
+AU  - Pinto, A.
+AU  - Grando, F.
+AU  - Zou, W.
+AU  - Assaf, Z. J.
+AU  - Vuky, J.
+AU  - Degaonkar, V.
+AU  - Steinberg, E. E.
+AU  - Bellmunt, J.
+AU  - Gschwend, J. E.
+AU  - IMvigor011 Investigators
+TI  - ctDNA-Guided Adjuvant Atezolizumab in Muscle-Invasive Bladder Cancer.
+JO  - The New England journal of medicine
+PY  - 2025
+VL  - 393
+IS  - 24
+SP  - 2395-2408
+DO  - 10.1056/NEJMoa2511885
+AN  - 41124204
+N1  - Ref. 81
+ER  - 
+
+TY  - JOUR
+ID  - E-109
+AU  - de Andrea, C. E.
+AU  - Abengozar-Muela, M.
+AU  - Arranz, J. &. #. x. c. 1. ;.
+AU  - Climent, M. A.
+AU  - Puente, J.
+AU  - Vizcay, &. #. x. c. 1. ;.
+AU  - Montero de la Fuente, L.
+AU  - Jurado, J. M.
+AU  - Bonfill, T.
+AU  - Santander, C.
+AU  - Villa, J. C.
+AU  - Pujol, E.
+AU  - Rosero, A. C.
+AU  - Gomez, J.
+AU  - Fernández, E. M.
+AU  - Álvarez Fernández, C.
+AU  - Ramirez, I.
+AU  - Arnáiz, P.
+AU  - López-Janeiro, &. #. x. c. 1. ;.
+AU  - Melero, I.
+AU  - Sanmamed, M. F.
+AU  - Pérez-Gracia, J. L.
+TI  - Association of PD-1, LAG-3 and TIM-3 expression on intratumoral CD8 T-cells with response to atezolizumab in a Real-World-Evidence biomarker study for advanced urothelial carcinoma patients.
+JO  - Oncoimmunology
+PY  - 2025
+VL  - 14
+IS  - 1
+SP  - 2538687
+DO  - 10.1080/2162402x.2025.2538687
+AN  - 40778981
+N1  - Ref. 82
+ER  - 
+
+TY  - JOUR
+ID  - E-124
+AU  - Luke, J. J.
+AU  - Bever, K.
+AU  - Hodi, F. S.
+AU  - Taube, J.
+AU  - Massey, A.
+AU  - Yao, D.
+AU  - Neely, J.
+AU  - Tam, R.
+AU  - Lee, G.
+AU  - Gupta, A.
+AU  - Dutta, S.
+AU  - Szabo, P.
+AU  - Bao, R.
+AU  - Reilly, T.
+TI  - Rationale and feasibility of a rapid integral biomarker program that informs immune-oncology clinical trials: the ADVISE trial.
+JO  - Journal for immunotherapy of cancer
+PY  - 2025
+VL  - 13
+IS  - 5
+SP  - e011170
+DO  - 10.1136/jitc-2024-011170
+AN  - 40389374
+N1  - Ref. 83
+ER  - 
+
+TY  - JOUR
+ID  - E-127
+AU  - Fang, B.
+AU  - Wei, Y.
+AU  - Zeng, H.
+AU  - Li, Y.
+AU  - Chen, S.
+AU  - Zhang, T.
+AU  - Pan, J.
+AU  - Wang, B.
+AU  - Wu, J.
+AU  - Jin, S.
+AU  - Gan, H.
+AU  - Hu, M.
+AU  - Zhang, D.
+AU  - Ye, D.
+AU  - Zhu, Y.
+TI  - Prevalence of mismatch repair genes mutations and clinical activity of PD-1 therapy in Chinese prostate cancer patients.
+JO  - Cancer immunology, immunotherapy : CII
+PY  - 2023
+VL  - 72
+IS  - 6
+SP  - 1541-1551
+DO  - 10.1007/s00262-022-03347-6
+AN  - 36522531
+N1  - Ref. 84
+ER  - 
+
+TY  - JOUR
+ID  - E-122
+AU  - Petrylak, D. P.
+AU  - Loriot, Y.
+AU  - Shaffer, D. R.
+AU  - Braiteh, F.
+AU  - Powderly, J.
+AU  - Harshman, L. C.
+AU  - Conkling, P.
+AU  - Delord, J. P.
+AU  - Gordon, M.
+AU  - Kim, J. W.
+AU  - Sarkar, I.
+AU  - Yuen, K.
+AU  - Kadel, E. E.
+AU  - Mariathasan, S.
+AU  - O'Hear, C.
+AU  - Narayanan, S.
+AU  - Fassò, M.
+AU  - Carroll, S.
+AU  - Powles, T.
+TI  - Safety and Clinical Activity of Atezolizumab in Patients with Metastatic Castration-Resistant Prostate Cancer: A Phase I Study.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+PY  - 2021
+VL  - 27
+IS  - 12
+SP  - 3360-3369
+DO  - 10.1158/1078-0432.ccr-20-1981
+AN  - 33568344
+N1  - Ref. 85
+ER  - 
+
+TY  - JOUR
+ID  - E-136
+AU  - Antonarakis, E. S.
+AU  - Piulats, J. M.
+AU  - Gross-Goupil, M.
+AU  - Goh, J.
+AU  - Ojamaa, K.
+AU  - Hoimes, C. J.
+AU  - Vaishampayan, U.
+AU  - Berger, R.
+AU  - Sezer, A.
+AU  - Alanko, T.
+AU  - de Wit, R.
+AU  - Li, C.
+AU  - Omlin, A.
+AU  - Procopio, G.
+AU  - Fukasawa, S.
+AU  - Tabata, K. I.
+AU  - Park, S. H.
+AU  - Feyerabend, S.
+AU  - Drake, C. G.
+AU  - Wu, H.
+AU  - Qiu, P.
+AU  - Kim, J.
+AU  - Poehlein, C.
+AU  - de Bono, J. S.
+TI  - Pembrolizumab for Treatment-Refractory Metastatic Castration-Resistant Prostate Cancer: Multicohort, Open-Label Phase II KEYNOTE-199 Study.
+JO  - Journal of clinical oncology : official journal of the American Society of Clinical Oncology
+PY  - 2020
+VL  - 38
+IS  - 5
+SP  - 395-405
+DO  - 10.1200/JCO.19.01638
+AN  - 31774688
+N1  - Ref. 86
+ER  - 
+
+TY  - JOUR
+ID  - E-121
+AU  - Lassoued, W.
+AU  - Madan, R. A.
+AU  - Xue, E.
+AU  - Burnett, D.
+AU  - Canubas, K. D.
+AU  - Bailey, S.
+AU  - Marté, J. L.
+AU  - Tsai, Y. T.
+AU  - Donahue, R. N.
+AU  - Turkbey, I. B.
+AU  - Papanicolau-Sengo, A.
+AU  - Williams, M.
+AU  - Hankin, A.
+AU  - Manukyan, M.
+AU  - Manu, M.
+AU  - Kang, Z.
+AU  - Pritchard, C.
+AU  - Dahut, W.
+AU  - Karzai, F.
+AU  - Schlom, J.
+AU  - Sater, S.
+AU  - Pinto, P.
+AU  - Gulley, J. L.
+TI  - Programmed death-1 inhibition increases vaccine-induced T-cell infiltration in patients with prostate cancer.
+JO  - Journal for immunotherapy of cancer
+PY  - 2025
+VL  - 13
+IS  - 6
+SP  - e010851
+DO  - 10.1136/jitc-2024-010851
+AN  - 40550568
+N1  - Ref. 87
+ER  - 
+
+TY  - JOUR
+ID  - E-126
+AU  - Gouda, M. A.
+AU  - Voss, M. H.
+AU  - Tawbi, H.
+AU  - Gordon, M.
+AU  - Tykodi, S. S.
+AU  - Lam, E. T.
+AU  - Vaishampayan, U.
+AU  - Tannir, N. M.
+AU  - Chaves, J.
+AU  - Nikolinakos, P.
+AU  - Fan, A.
+AU  - Lee, R.
+AU  - McDermott, D.
+AU  - Shapiro, G. I.
+AU  - Gandhi, L.
+AU  - Bhatia, S.
+AU  - Katragadda, V.
+AU  - Meric-Bernstam, F.
+TI  - A phase I/II study of the safety and efficacy of telaglenastat (CB-839) in combination with nivolumab in patients with metastatic melanoma, renal cell carcinoma, and non-small-cell lung cancer.
+JO  - ESMO open
+PY  - 2025
+VL  - 10
+IS  - 5
+SP  - 104536
+DO  - 10.1016/j.esmoop.2025.104536
+AN  - 40359708
+N1  - Ref. 88
 ER  - 
 
 TY  - JOUR
@@ -1138,157 +3028,36 @@ IS  - 11
 SP  - 1497-1518.e11
 DO  - 10.1016/j.ccell.2021.10.001
 AN  - 34715028
-N1  - Ref. 32
+N1  - Ref. 89
 ER  - 
 
 TY  - JOUR
-ID  - E-023
-AU  - Debatin, N. F.
-AU  - Bady, E.
-AU  - Mandelkow, T.
-AU  - Huang, Z.
-AU  - Lurati, M. C. J.
-AU  - Raedler, J. B.
-AU  - Müller, J. H.
-AU  - Vettorazzi, E.
-AU  - Plage, H.
-AU  - Samtleben, H.
-AU  - Klatte, T.
-AU  - Hofbauer, S.
-AU  - Elezkurtaj, S.
-AU  - Furlano, K.
-AU  - Weinberger, S.
-AU  - Giacomo Bruch, P.
-AU  - Horst, D.
-AU  - Roßner, F.
-AU  - Schallenberg, S.
-AU  - Marx, A. H.
-AU  - Fisch, M.
-AU  - Rink, M.
-AU  - Slojewski, M.
-AU  - Kaczmarek, K.
-AU  - Ecke, T. H.
-AU  - Hallmann, S.
-AU  - Koch, S.
-AU  - Adamini, N.
-AU  - Lennartz, M.
-AU  - Minner, S.
-AU  - Simon, R.
-AU  - Sauter, G.
-AU  - Zecha, H.
-AU  - Schlomm, T.
-AU  - Blessin, N. C.
-TI  - Prognostic Impact and Spatial Interplay of Immune Cells in Urothelial Cancer.
-JO  - European urology
+ID  - E-101
+AU  - Siefker-Radtke, A. O.
+AU  - Matsubara, N.
+AU  - Park, S. H.
+AU  - Huddart, R. A.
+AU  - Burgess, E. F.
+AU  - Özgüroğlu, M.
+AU  - Valderrama, B. P.
+AU  - Laguerre, B.
+AU  - Basso, U.
+AU  - Triantos, S.
+AU  - Akapame, S.
+AU  - Kean, Y.
+AU  - Deprince, K.
+AU  - Mukhopadhyay, S.
+AU  - Loriot, Y.
+AU  - THOR cohort 2 investigators
+TI  - Erdafitinib versus pembrolizumab in pretreated patients with advanced or metastatic urothelial cancer with select FGFR alterations: cohort 2 of the randomized phase III THOR trial.
+JO  - Annals of oncology : official journal of the European Society for Medical Oncology
 PY  - 2024
-VL  - 86
+VL  - 35
 IS  - 1
-SP  - 42-51
-DO  - 10.1016/j.eururo.2024.01.023
-AN  - 38383257
-N1  - Ref. 33
-ER  - 
-
-TY  - JOUR
-ID  - E-020
-AU  - Hawley, J. E.
-AU  - Obradovic, A. Z.
-AU  - Dallos, M. C.
-AU  - Lim, E. A.
-AU  - Runcie, K.
-AU  - Ager, C. R.
-AU  - McKiernan, J.
-AU  - Anderson, C. B.
-AU  - Decastro, G. J.
-AU  - Weintraub, J.
-AU  - Virk, R.
-AU  - Lowy, I.
-AU  - Hu, J.
-AU  - Chaimowitz, M. G.
-AU  - Guo, X. V.
-AU  - Zhang, Y.
-AU  - Haffner, M. C.
-AU  - Worley, J.
-AU  - Stein, M. N.
-AU  - Califano, A.
-AU  - Drake, C. G.
-TI  - Anti-PD-1 immunotherapy with androgen deprivation therapy induces robust immune infiltration in metastatic castration-sensitive prostate cancer.
-JO  - Cancer cell
-PY  - 2023
-VL  - 41
-IS  - 11
-SP  - 1972-1988.e5
-DO  - 10.1016/j.ccell.2023.10.006
-AN  - 37922910
-N1  - Ref. 34
-ER  - 
-
-TY  - JOUR
-ID  - E-029
-AU  - Motzer, R. J.
-AU  - Banchereau, R.
-AU  - Hamidi, H.
-AU  - Powles, T.
-AU  - McDermott, D.
-AU  - Atkins, M. B.
-AU  - Escudier, B.
-AU  - Liu, L. F.
-AU  - Leng, N.
-AU  - Abbas, A. R.
-AU  - Fan, J.
-AU  - Koeppen, H.
-AU  - Lin, J.
-AU  - Carroll, S.
-AU  - Hashimoto, K.
-AU  - Mariathasan, S.
-AU  - Green, M.
-AU  - Tayama, D.
-AU  - Hegde, P. S.
-AU  - Schiff, C.
-AU  - Huseni, M. A.
-AU  - Rini, B.
-TI  - Molecular Subsets in Renal Cancer Determine Outcome to Checkpoint and Angiogenesis Blockade.
-JO  - Cancer cell
-PY  - 2020
-VL  - 38
-IS  - 6
-SP  - 803-817.e4
-DO  - 10.1016/j.ccell.2020.10.011
-AN  - 33157048
-N1  - Ref. 35
-ER  - 
-
-TY  - JOUR
-ID  - E-010
-AU  - Motzer, R. J.
-AU  - Powles, T.
-AU  - Atkins, M. B.
-AU  - Escudier, B.
-AU  - McDermott, D. F.
-AU  - Alekseev, B. Y.
-AU  - Lee, J. L.
-AU  - Suarez, C.
-AU  - Stroyakovskiy, D.
-AU  - De Giorgi, U.
-AU  - Donskov, F.
-AU  - Mellado, B.
-AU  - Banchereau, R.
-AU  - Hamidi, H.
-AU  - Khan, O.
-AU  - Craine, V.
-AU  - Huseni, M.
-AU  - Flinn, N.
-AU  - Dubey, S.
-AU  - Rini, B. I.
-TI  - Final Overall Survival and Molecular Analysis in IMmotion151, a Phase 3 Trial Comparing Atezolizumab Plus Bevacizumab vs Sunitinib in Patients With Previously Untreated Metastatic Renal Cell Carcinoma.
-JO  - JAMA oncology
-PY  - 2022
-VL  - 8
-IS  - 2
-SP  - 275-280
-DO  - 10.1001/jamaoncol.2021.5981
-AN  - 34940781
-N1  - Ref. 36
+SP  - 107-117
+DO  - 10.1016/j.annonc.2023.10.003
+AN  - 37871702
+N1  - Ref. 90
 ER  - 
 
 TY  - JOUR
@@ -1309,7 +3078,7 @@ IS  - 6
 SP  - 961-964
 DO  - 10.1016/j.eururo.2019.02.017
 AN  - 30851984
-N1  - Ref. 37
+N1  - Ref. 92
 ER  - 
 
 TY  - JOUR
@@ -1374,205 +3143,7 @@ IS  - 10
 SP  - 4441-4453
 DO  - 10.1172/jci121924
 AN  - 30179225
-N1  - Ref. 38
-ER  - 
-
-TY  - JOUR
-ID  - E-028
-AU  - Abida, W.
-AU  - Cheng, M. L.
-AU  - Armenia, J.
-AU  - Middha, S.
-AU  - Autio, K. A.
-AU  - Vargas, H. A.
-AU  - Rathkopf, D.
-AU  - Morris, M. J.
-AU  - Danila, D. C.
-AU  - Slovin, S. F.
-AU  - Carbone, E.
-AU  - Barnett, E. S.
-AU  - Hullings, M.
-AU  - Hechtman, J. F.
-AU  - Zehir, A.
-AU  - Shia, J.
-AU  - Jonsson, P.
-AU  - Stadler, Z. K.
-AU  - Srinivasan, P.
-AU  - Laudone, V. P.
-AU  - Reuter, V.
-AU  - Wolchok, J. D.
-AU  - Socci, N. D.
-AU  - Taylor, B. S.
-AU  - Berger, M. F.
-AU  - Kantoff, P. W.
-AU  - Sawyers, C. L.
-AU  - Schultz, N.
-AU  - Solit, D. B.
-AU  - Gopalan, A.
-AU  - Scher, H. I.
-TI  - Analysis of the Prevalence of Microsatellite Instability in Prostate Cancer and Response to Immune Checkpoint Blockade.
-JO  - JAMA oncology
-PY  - 2019
-VL  - 5
-IS  - 4
-SP  - 471-478
-DO  - 10.1001/jamaoncol.2018.5801
-AN  - 30589920
-N1  - Ref. 39
-ER  - 
-
-TY  - JOUR
-ID  - E-031
-AU  - Lenis, A. T.
-AU  - Ravichandran, V.
-AU  - Brown, S.
-AU  - Alam, S. M.
-AU  - Katims, A.
-AU  - Truong, H.
-AU  - Reisz, P. A.
-AU  - Vasselman, S.
-AU  - Nweji, B.
-AU  - Autio, K. A.
-AU  - Morris, M. J.
-AU  - Slovin, S. F.
-AU  - Rathkopf, D.
-AU  - Danila, D.
-AU  - Woo, S.
-AU  - Vargas, H. A.
-AU  - Laudone, V. P.
-AU  - Ehdaie, B.
-AU  - Reuter, V.
-AU  - Arcila, M.
-AU  - Berger, M. F.
-AU  - Viale, A.
-AU  - Scher, H. I.
-AU  - Schultz, N.
-AU  - Gopalan, A.
-AU  - Donoghue, M. T. A.
-AU  - Ostrovnaya, I.
-AU  - Stopsack, K. H.
-AU  - Solit, D. B.
-AU  - Abida, W.
-TI  - Microsatellite Instability, Tumor Mutational Burden, and Response to Immune Checkpoint Blockade in Patients with Prostate Cancer.
-JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
-PY  - 2024
-VL  - 30
-IS  - 17
-SP  - 3894-3903
-DO  - 10.1158/1078-0432.ccr-23-3403
-AN  - 38949888
-N1  - Ref. 40
-ER  - 
-
-TY  - JOUR
-ID  - E-038
-AU  - van Wilpe, S.
-AU  - Taha, T.
-AU  - Rothmann, E. C.
-AU  - Altshuler, E.
-AU  - Park, J.
-AU  - Ledet, E. M.
-AU  - Rothermundt, C.
-AU  - Bergman, A. M.
-AU  - Willemsen, A. E. C. A. B.
-AU  - Tsantoulis, P.
-AU  - Oldenburg, J.
-AU  - Bernard-Tessier, A.
-AU  - Fizazi, K.
-AU  - Robbrecht, D. G. J.
-AU  - Bruijnen, C. P.
-AU  - van der Hulle, T.
-AU  - Antonarakis, E. S.
-AU  - Omlin, A.
-AU  - Grönberg, H.
-AU  - Armstrong, A. J.
-AU  - Sartor, O.
-AU  - Sena, L. A.
-AU  - Beltran, H.
-AU  - de Bono, J. S.
-AU  - Mehra, N.
-TI  - Efficacy of Anti-PD-(L)1 Immunotherapy in Patients with DNA Mismatch Repair-deficient Metastatic Castration-resistant Prostate Cancer.
-JO  - European urology oncology
-PY  - 2025
-VL  - 8
-IS  - 4
-SP  - 1020-1029
-DO  - 10.1016/j.euo.2025.04.016
-AN  - 40651931
-N1  - Ref. 41
-ER  - 
-
-TY  - JOUR
-ID  - E-035
-AU  - Nguyen, C. B.
-AU  - Reimers, M. A.
-AU  - Perera, C.
-AU  - Abida, W.
-AU  - Chou, J.
-AU  - Feng, F. Y.
-AU  - Antonarakis, E. S.
-AU  - McKay, R. R.
-AU  - Pachynski, R. K.
-AU  - Zhang, J.
-AU  - Reichert, Z. R.
-AU  - Palmbos, P. L.
-AU  - Caram, M. E. V.
-AU  - Vaishampayan, U. N.
-AU  - Heath, E. I.
-AU  - Hopkins, A. C.
-AU  - Cieslik, M. P.
-AU  - Wu, Y. M.
-AU  - Robinson, D. R.
-AU  - Baladandayuthapani, V.
-AU  - Chinnaiyan, A. M.
-AU  - Alva, A. S.
-TI  - Evaluating Immune Checkpoint Blockade in Metastatic Castration-Resistant Prostate Cancers with Deleterious CDK12 Alterations in the Phase 2 IMPACT Trial.
-JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
-PY  - 2024
-VL  - 30
-IS  - 15
-SP  - 3200-3210
-DO  - 10.1158/1078-0432.ccr-24-0400
-AN  - 38787530
-N1  - Ref. 42
-ER  - 
-
-TY  - JOUR
-ID  - E-012
-AU  - Powles, T.
-AU  - Kockx, M.
-AU  - Rodriguez-Vida, A.
-AU  - Duran, I.
-AU  - Crabb, S. J.
-AU  - Van Der Heijden, M. S.
-AU  - Szabados, B.
-AU  - Pous, A. F.
-AU  - Gravis, G.
-AU  - Herranz, U. A.
-AU  - Protheroe, A.
-AU  - Ravaud, A.
-AU  - Maillet, D.
-AU  - Mendez, M. J.
-AU  - Suarez, C.
-AU  - Linch, M.
-AU  - Prendergast, A.
-AU  - van Dam, P. J.
-AU  - Stanoeva, D.
-AU  - Daelemans, S.
-AU  - Mariathasan, S.
-AU  - Tea, J. S.
-AU  - Mousa, K.
-AU  - Banchereau, R.
-AU  - Castellano, D.
-TI  - Clinical efficacy and biomarker analysis of neoadjuvant atezolizumab in operable urothelial carcinoma in the ABACUS trial.
-JO  - Nature medicine
-PY  - 2019
-VL  - 25
-IS  - 11
-SP  - 1706-1714
-DO  - 10.1038/s41591-019-0628-7
-AN  - 31686036
-N1  - Ref. 43
+N1  - Ref. 93
 ER  - 
 
 TY  - JOUR
@@ -1605,452 +3176,44 @@ IS  - 1
 SP  - 3503
 DO  - 10.1038/s41467-018-05992-x
 AN  - 30158554
-N1  - Ref. 44
+N1  - Ref. 94
 ER  - 
 
 TY  - JOUR
-ID  - E-003
-AU  - Bellmunt, J.
-AU  - de Wit, R.
-AU  - Fradet, Y.
-AU  - Climent, M. A.
-AU  - Petrylak, D. P.
-AU  - Lee, J. L.
-AU  - Fong, L.
-AU  - Necchi, A.
-AU  - Sternberg, C. N.
-AU  - O'Donnell, P. H.
-AU  - Powles, T.
-AU  - Plimack, E. R.
-AU  - Bajorin, D. F.
-AU  - Balar, A. V.
-AU  - Castellano, D.
-AU  - Choueiri, T. K.
-AU  - Culine, S.
-AU  - Gerritsen, W.
-AU  - Gurney, H.
-AU  - Quinn, D. I.
-AU  - Vuky, J.
-AU  - Vogelzang, N. J.
-AU  - Cristescu, R.
-AU  - Lunceford, J.
-AU  - Saadatpour, A.
-AU  - Loboda, A.
-AU  - Ma, J.
-AU  - Rajasagi, M.
-AU  - Godwin, J. L.
-AU  - Homet Moreno, B.
-AU  - Grivas, P.
-TI  - Putative Biomarkers of Clinical Benefit With Pembrolizumab in Advanced Urothelial Cancer: Results from the KEYNOTE-045 and KEYNOTE-052 Landmark Trials.
-JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
-PY  - 2022
-VL  - 28
-IS  - 10
-SP  - 2050-2060
-DO  - 10.1158/1078-0432.ccr-21-3089
-AN  - 35247908
-N1  - Ref. 45
-ER  - 
-
-TY  - JOUR
-ID  - E-006
-AU  - Beckabir, W.
-AU  - Zhou, M.
-AU  - Lee, J. S.
-AU  - Vensko, S. P.
-AU  - Woodcock, M. G.
-AU  - Wang, H. H.
-AU  - Wobker, S. E.
-AU  - Atassi, G.
-AU  - Wilkinson, A. D.
-AU  - Fowler, K.
-AU  - Flick, L. M.
-AU  - Damrauer, J. S.
-AU  - Harrison, M. R.
-AU  - McKinnon, K. P.
-AU  - Rose, T. L.
-AU  - Milowsky, M. I.
-AU  - Serody, J. S.
-AU  - Kim, W. Y.
-AU  - Vincent, B. G.
-TI  - Immune features are associated with response to neoadjuvant chemo-immunotherapy for muscle-invasive bladder cancer.
-JO  - Nature communications
-PY  - 2024
-VL  - 15
-IS  - 1
-SP  - 4448
-DO  - 10.1038/s41467-024-48480-1
-AN  - 38789460
-N1  - Ref. 46
-ER  - 
-
-TY  - JOUR
-ID  - E-008
-AU  - Motzer, R. J.
-AU  - Robbins, P. B.
-AU  - Powles, T.
-AU  - Albiges, L.
-AU  - Haanen, J. B.
-AU  - Larkin, J.
-AU  - Mu, X. J.
-AU  - Ching, K. A.
-AU  - Uemura, M.
-AU  - Pal, S. K.
-AU  - Alekseev, B.
-AU  - Gravis, G.
-AU  - Campbell, M. T.
-AU  - Penkov, K.
-AU  - Lee, J. L.
-AU  - Hariharan, S.
-AU  - Wang, X.
-AU  - Zhang, W.
-AU  - Wang, J.
-AU  - Chudnovsky, A.
-AU  - di Pietro, A.
-AU  - Donahue, A. C.
-AU  - Choueiri, T. K.
-TI  - Avelumab plus axitinib versus sunitinib in advanced renal cell carcinoma: biomarker analysis of the phase 3 JAVELIN Renal 101 trial.
-JO  - Nature medicine
-PY  - 2020
-VL  - 26
-IS  - 11
-SP  - 1733-1741
-DO  - 10.1038/s41591-020-1044-8
-AN  - 32895571
-N1  - Ref. 47
-ER  - 
-
-TY  - JOUR
-ID  - E-007
-AU  - McDermott, D. F.
-AU  - Huseni, M. A.
-AU  - Atkins, M. B.
-AU  - Motzer, R. J.
-AU  - Rini, B. I.
-AU  - Escudier, B.
-AU  - Fong, L.
-AU  - Joseph, R. W.
-AU  - Pal, S. K.
-AU  - Reeves, J. A.
-AU  - Sznol, M.
-AU  - Hainsworth, J.
-AU  - Rathmell, W. K.
-AU  - Stadler, W. M.
-AU  - Hutson, T.
-AU  - Gore, M. E.
-AU  - Ravaud, A.
-AU  - Bracarda, S.
-AU  - Suárez, C.
-AU  - Danielli, R.
-AU  - Gruenwald, V.
-AU  - Choueiri, T. K.
-AU  - Nickles, D.
-AU  - Jhunjhunwala, S.
-AU  - Piault-Louis, E.
-AU  - Thobhani, A.
-AU  - Qiu, J.
-AU  - Chen, D. S.
-AU  - Hegde, P. S.
-AU  - Schiff, C.
-AU  - Fine, G. D.
-AU  - Powles, T.
-TI  - Clinical activity and molecular correlates of response to atezolizumab alone or in combination with bevacizumab versus sunitinib in renal cell carcinoma.
-JO  - Nature medicine
-PY  - 2018
-VL  - 24
-IS  - 6
-SP  - 749-757
-DO  - 10.1038/s41591-018-0053-3
-AN  - 29867230
-N1  - Ref. 48
-ER  - 
-
-TY  - JOUR
-ID  - E-014
-AU  - Motzer, R. J.
-AU  - Porta, C.
-AU  - Eto, M.
-AU  - Hutson, T. E.
-AU  - Rha, S. Y.
-AU  - Merchan, J. R.
-AU  - Winquist, E.
-AU  - Gurney, H.
-AU  - Grünwald, V.
-AU  - George, S.
-AU  - Markensohn, J.
-AU  - Burgents, J. E.
-AU  - Cristescu, R.
-AU  - Sachdev, P.
-AU  - Narita, Y.
-AU  - Huang, J.
-AU  - Zhao, Z.
-AU  - Okpara, C. E.
-AU  - Minoshima, Y.
-AU  - Choueiri, T. K.
-TI  - Biomarker analyses from the phase III randomized CLEAR trial: lenvatinib plus pembrolizumab versus sunitinib in advanced renal cell carcinoma.
-JO  - Annals of oncology : official journal of the European Society for Medical Oncology
-PY  - 2025
-VL  - 36
-IS  - 4
-SP  - 375-386
-DO  - 10.1016/j.annonc.2024.12.003
-AN  - 39672382
-N1  - Ref. 49
-ER  - 
-
-TY  - JOUR
-ID  - E-033
-AU  - Maiorano, B. A.
-AU  - Di Maio, M.
-AU  - Cerbone, L.
-AU  - Maiello, E.
-AU  - Procopio, G.
-AU  - Roviello, G.
-AU  - MeetURO Group
-TI  - Significance of PD-L1 in Metastatic Urothelial Carcinoma Treated With Immune Checkpoint Inhibitors: A Systematic Review and Meta-Analysis.
-JO  - JAMA network open
-PY  - 2024
-VL  - 7
-IS  - 3
-SP  - e241215
-DO  - 10.1001/jamanetworkopen.2024.1215
-AN  - 38446479
-N1  - Ref. 50
-ER  - 
-
-TY  - JOUR
-ID  - E-036
-AU  - Wang, Z.
-AU  - Huang, D.
-AU  - Li, S.
-AU  - Ke, L.
-TI  - Role of tumor mutational burden in patients with urothelial carcinoma treated with immune checkpoint inhibitors: a systematic review and meta-analysis.
-JO  - Frontiers in immunology
-PY  - 2025
-VL  - 16
-SP  - 1592761
-DO  - 10.3389/fimmu.2025.1592761
-AN  - 40491916
-N1  - Ref. 51
-ER  - 
-
-TY  - JOUR
-ID  - E-032
-AU  - Gandara, D. R.
-AU  - Agarwal, N.
-AU  - Gupta, S.
-AU  - Klempner, S. J.
-AU  - Andrews, M. C.
-AU  - Mahipal, A.
-AU  - Subbiah, V.
-AU  - Eskander, R. N.
-AU  - Carbone, D. P.
-AU  - Riess, J. W.
-AU  - Sammons, S.
-AU  - Snider, J.
-AU  - Bouzit, L.
-AU  - Cho-Phan, C.
-AU  - Price, M.
-AU  - Li, G.
-AU  - Quintanilha, J. C. F.
-AU  - Huang, R. S. P.
-AU  - Ross, J. S.
-AU  - Fabrizio, D.
-AU  - Oxnard, G. R.
-AU  - Graf, R. P.
-TI  - Tumor mutational burden and survival on immune checkpoint inhibition in >8000 patients across 24 cancer types.
-JO  - Journal for immunotherapy of cancer
-PY  - 2025
-VL  - 13
-IS  - 2
-SP  - e010311
-DO  - 10.1136/jitc-2024-010311
-AN  - 39915003
-N1  - Ref. 52
-ER  - 
-
-TY  - JOUR
-ID  - E-013
-AU  - Ferreiro-Pantín, M.
-AU  - Anido-Herranz, U.
-AU  - Betancor, Y. Z.
-AU  - Cebey-López, V.
-AU  - León-Mateos, L.
-AU  - García-González, J.
-AU  - García-Acuña, S. M.
-AU  - Fernández-Díaz, N.
-AU  - Tubio, J. M. C.
-AU  - López-López, R.
-AU  - Ruiz-Bañobre, J.
-TI  - Clinical, molecular, and immune correlates of the Immunotherapy Response Score in patients with advanced urothelial carcinoma under atezolizumab monotherapy: analysis of the phase II IMvigor210 trial.
-JO  - ESMO open
+ID  - E-102
+AU  - Erlmeier, F.
+AU  - Klümper, N.
+AU  - Landgraf, L.
+AU  - Strissel, P. L.
+AU  - Strick, R.
+AU  - Sikic, D.
+AU  - Taubert, H.
+AU  - Wach, S.
+AU  - Geppert, C. I.
+AU  - Bahlinger, V.
+AU  - Breyer, J.
+AU  - Ritter, M.
+AU  - Bolenz, C.
+AU  - Roghmann, F.
+AU  - Erben, P.
+AU  - Schwamborn, K.
+AU  - Wirtz, R. M.
+AU  - Horn, T.
+AU  - Wullich, B.
+AU  - Hölzel, M.
+AU  - Hartmann, A.
+AU  - Gschwend, J. E.
+AU  - Weichert, W.
+AU  - Eckstein, M.
+TI  - Spatial Immunephenotypes of Distant Metastases but not Matched Primary Urothelial Carcinomas Predict Response to Immune Checkpoint Inhibition.
+JO  - European urology
 PY  - 2023
-VL  - 8
-IS  - 4
-SP  - 101611
-DO  - 10.1016/j.esmoop.2023.101611
-AN  - 37516059
-N1  - Ref. 53
-ER  - 
-
-TY  - JOUR
-ID  - E-005
-AU  - El Ahmar, N.
-AU  - Paul, M. A.
-AU  - Simsek, B.
-AU  - Matar, S.
-AU  - Jegede, O. A.
-AU  - Laimon, Y. N.
-AU  - Savla, V.
-AU  - Mohanna, R.
-AU  - de Oliveira, G. R.
-AU  - Bagheri Sheshdeh, A.
-AU  - Denize, T.
-AU  - West, D. J.
-AU  - Seager, M. D.
-AU  - Sun, M.
-AU  - Choueiri, T. K.
-AU  - Xie, W.
-AU  - Freeman, G. J.
-AU  - Sharpe, A. H.
-AU  - Braun, D. A.
-AU  - Haas, N. B.
-AU  - Hammers, H.
-AU  - Bilen, M. A.
-AU  - Stein, M.
-AU  - Sosman, J. A.
-AU  - Wu, C. J.
-AU  - McDermott, D. F.
-AU  - Atkins, M. B.
-AU  - Signoretti, S.
-TI  - Dissecting the Tumor Microenvironment to Identify Biomarkers of Outcome to Anti-PD-1 Therapy in Clear-Cell Renal Cell Carcinoma: Analyses of the HCRN GU16-260 Trial.
-JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
-PY  - 2026
-VL  - 32
-IS  - 16
-SP  - 3608-3619
-DO  - 10.1158/1078-0432.ccr-26-0216
-AN  - 42149133
-N1  - Ref. 54
-ER  - 
-
-TY  - JOUR
-ID  - E-016
-AU  - Ficial, M.
-AU  - Jegede, O. A.
-AU  - Sant'Angelo, M.
-AU  - Hou, Y.
-AU  - Flaifel, A.
-AU  - Pignon, J. C.
-AU  - Braun, D. A.
-AU  - Wind-Rotolo, M.
-AU  - Sticco-Ivins, M. A.
-AU  - Catalano, P. J.
-AU  - Freeman, G. J.
-AU  - Sharpe, A. H.
-AU  - Hodi, F. S.
-AU  - Motzer, R. J.
-AU  - Wu, C. J.
-AU  - Atkins, M. B.
-AU  - McDermott, D. F.
-AU  - Shukla, S. A.
-AU  - Choueiri, T. K.
-AU  - Signoretti, S.
-TI  - Expression of T-Cell Exhaustion Molecules and Human Endogenous Retroviruses as Predictive Biomarkers for Response to Nivolumab in Metastatic Clear Cell Renal Cell Carcinoma.
-JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
-PY  - 2021
-VL  - 27
-IS  - 5
-SP  - 1371-1380
-DO  - 10.1158/1078-0432.ccr-20-3084
-AN  - 33219016
-N1  - Ref. 55
-ER  - 
-
-TY  - JOUR
-ID  - E-025
-AU  - Zhang, Y.
-AU  - Zhu, Y.
-AU  - Liu, Z.
-AU  - Li, H.
-AU  - Zhong, B.
-AU  - Cui, X.
-AU  - Kong, Y.
-AU  - Lu, H.
-TI  - Deep spatial proteomics reveals a suppressive immune niche linked to immune evasion in renal cell carcinoma.
-JO  - Cancer drug resistance (Alhambra, Calif.)
-PY  - 2026
-VL  - 9
-SP  - 19
-DO  - 10.20517/cdr.2026.27
-AN  - 42267194
-N1  - Ref. 56
-ER  - 
-
-TY  - JOUR
-ID  - E-011
-AU  - Grande, E.
-AU  - Sibai, M.
-AU  - Grases, D.
-AU  - Andrada, E.
-AU  - Reig, O.
-AU  - Escobosa, M.
-AU  - Azueta, A.
-AU  - Castellano, D.
-AU  - Puente, J.
-AU  - Martínez de Villarreal, J.
-AU  - Font, A.
-AU  - Alonso-Gordoa, T.
-AU  - Benítez, R.
-AU  - Moreno-Oya, A.
-AU  - Álvarez-Maestro, M.
-AU  - Burgos, J.
-AU  - Climent, M. A.
-AU  - Domínguez, M.
-AU  - Galván, P.
-AU  - Galante, I.
-AU  - García, J. F.
-AU  - Perez, E.
-AU  - García Del Muro, X.
-AU  - Guerrero-Ramos, F.
-AU  - Marqués, M.
-AU  - Maroto, P.
-AU  - Paramio, J. M.
-AU  - Pinto, A.
-AU  - Prat, A.
-AU  - Malats, N.
-AU  - Durán, I.
-AU  - Porta-Pardo, E.
-AU  - Real, F. X.
-TI  - Spatial architecture contributes to failure of bulk biomarker-guided neoadjuvant immunotherapy selection in bladder cancer: The DUTRENEO study.
-JO  - Cell reports. Medicine
-PY  - 2026
-VL  - 7
-IS  - 7
-SP  - 102878
-DO  - 10.1016/j.xcrm.2026.102878
-AN  - 42335902
-N1  - Ref. 57
-ER  - 
-
-TY  - JOUR
-ID  - E-037
-AU  - Boll, L. M.
-AU  - Vázquez Montes de Oca, S.
-AU  - Camarena, M. E.
-AU  - Castelo, R.
-AU  - Bellmunt, J.
-AU  - Perera-Bel, J.
-AU  - Albà, M. M.
-TI  - Predicting immunotherapy response of advanced bladder cancer through a meta-analysis of six independent cohorts.
-JO  - Nature communications
-PY  - 2025
-VL  - 16
-IS  - 1
-SP  - 1213
-DO  - 10.1038/s41467-025-56462-0
-AN  - 39979258
-N1  - Ref. 58
+VL  - 83
+IS  - 2
+SP  - 133-142
+DO  - 10.1016/j.eururo.2022.10.020
+AN  - 36372626
+N1  - Ref. 95
 ER  - 
 
 TY  - JOUR
@@ -2067,7 +3230,7 @@ IS  - 13
 SP  - 3753-3758
 DO  - 10.1158/1078-0432.CCR-18-4070
 AN  - 30787022
-N1  - Ref. 59
+N1  - Ref. 96
 ER  - 
 
 TY  - JOUR
@@ -2092,7 +3255,7 @@ IS  - 17
 SP  - 4685-4689
 DO  - 10.1158/1078-0432.CCR-21-0327
 AN  - 34083238
-N1  - Ref. 60
+N1  - Ref. 97
 ER  - 
 
 TY  - JOUR
@@ -2130,5 +3293,97 @@ IS  - 1
 SP  - 308
 DO  - 10.1186/s13059-024-03435-z
 AN  - 39639369
-N1  - Ref. 61
+N1  - Ref. 98
+ER  - 
+
+TY  - JOUR
+ID  - E-099
+AU  - Powles, T.
+AU  - Carroll, D.
+AU  - Chowdhury, S.
+AU  - Gravis, G.
+AU  - Joly, F.
+AU  - Carles, J.
+AU  - Fléchon, A.
+AU  - Maroto, P.
+AU  - Petrylak, D.
+AU  - Rolland, F.
+AU  - Cook, N.
+AU  - Balar, A. V.
+AU  - Sridhar, S. S.
+AU  - Galsky, M. D.
+AU  - Grivas, P.
+AU  - Ravaud, A.
+AU  - Jones, R.
+AU  - Cosaert, J.
+AU  - Hodgson, D.
+AU  - Kozarewa, I.
+AU  - Mather, R.
+AU  - McEwen, R.
+AU  - Mercier, F.
+AU  - Landers, D.
+TI  - An adaptive, biomarker-directed platform study of durvalumab in combination with targeted therapies in advanced urothelial cancer.
+JO  - Nature medicine
+PY  - 2021
+VL  - 27
+IS  - 5
+SP  - 793-801
+DO  - 10.1038/s41591-021-01317-6
+AN  - 33941921
+N1  - Ref. 99
+ER  - 
+
+TY  - JOUR
+ID  - E-100
+AU  - Vano, Y. A.
+AU  - Elaidi, R.
+AU  - Bennamoun, M.
+AU  - Chevreau, C.
+AU  - Borchiellini, D.
+AU  - Pannier, D.
+AU  - Maillet, D.
+AU  - Gross-Goupil, M.
+AU  - Tournigand, C.
+AU  - Laguerre, B.
+AU  - Barthélémy, P.
+AU  - Coquan, E.
+AU  - Gravis, G.
+AU  - Houede, N.
+AU  - Cancel, M.
+AU  - Huillard, O.
+AU  - Beuzeboc, P.
+AU  - Fournier, L.
+AU  - Méjean, A.
+AU  - Cathelineau, X.
+AU  - Doumerc, N.
+AU  - Paparel, P.
+AU  - Bernhard, J. C.
+AU  - de la Taille, A.
+AU  - Bensalah, K.
+AU  - Tricard, T.
+AU  - Waeckel, T.
+AU  - Pignot, G.
+AU  - Braychenko, E.
+AU  - Caruso, S.
+AU  - Sun, C. M.
+AU  - Verkarre, V.
+AU  - Lacroix, G.
+AU  - Moreira, M.
+AU  - Meylan, M.
+AU  - Bougouïn, A.
+AU  - Phan, L.
+AU  - Thibault-Carpentier, C.
+AU  - Zucman-Rossi, J.
+AU  - Fridman, W. H.
+AU  - Sautès-Fridman, C.
+AU  - Oudard, S.
+TI  - Nivolumab, nivolumab-ipilimumab, and VEGFR-tyrosine kinase inhibitors as first-line treatment for metastatic clear-cell renal cell carcinoma (BIONIKK): a biomarker-driven, open-label, non-comparative, randomised, phase 2 trial.
+JO  - The Lancet. Oncology
+PY  - 2022
+VL  - 23
+IS  - 5
+SP  - 612-624
+DO  - 10.1016/S1470-2045(22)00128-0
+AN  - 35390339
+N1  - Ref. 100
 ER  - 

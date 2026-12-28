@@ -13,7 +13,9 @@ Archived in Zenodo (DOI resolving to the latest version): https://doi.org/10.528
 | `selection/` | Core list of studies read in full (`core-list.*`), studies without an available full text, overlapping cohorts, and `study-id-key.csv` (study identifier, reference, DOI, PMID) |
 | `verification/figure-verification.csv` | Question-by-question check of the figures cited against the source. Answer: C = confirmed, K = corrected, N = cannot affirm. Study identifiers (E-xxx) are explained in `selection/study-id-key.csv`; V-xxx codes are internal identifiers of the cited values |
 | `references/` | Reference list as cited (Markdown and RIS) |
-| `figures/` | Figure 1 (SVG, PDF, PNG and TIFF at 300 dpi) |
+| `figures/` | Figure 1 (SVG, PNG at 300 dpi), Figure 2 (SVG, PDF, PNG at 300 dpi) and Supplementary Figure S2, flow of records (SVG, PNG), as in the revised manuscript |
+| `search/sensitivity/` | Sensitivity search without the per-layer caps: 469 records the caps left out, with a title triage by the model |
+| `screening/` | Blinded human screening of the model's selection: agreement and kappa for titles and abstracts |
 | `LICENSE.md` | CC BY 4.0 (data and documents), MIT (code) |
 | `CITATION.cff` | Citation metadata |
 | `scripts/` | Python scripts for the searches (PubMed, Europe PMC, OpenAlex, ClinicalTrials.gov) and the editorial-notice check |

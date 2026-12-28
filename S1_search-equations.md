@@ -14,7 +14,7 @@ Review: *The Tumor Immune Microenvironment in Prostate, Urothelial and Renal Can
 | Candidates reviewed by title and design; abstracts read | 16 Nov 2026 | 172 abstracts read |
 | Studies selected | 16 Nov 2026 | 98 (core 41; extended 46; foundational 4; preclinical 7) |
 | Full text obtained | 17-19 Nov 2026 | 93 of 98 (five of the extended set not obtained) |
-| Excluded for editorial notices or status | 16 Nov 2026 | 1 retracted, 1 expression of concern, 30 preprints |
+| Excluded for editorial notices or status | 16 Nov 2026 | 1 retracted, 1 expression of concern, 16 preprints |
 
 ## S1.2. PubMed (MEDLINE) equations
 
